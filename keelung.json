@@ -1,251 +1,29 @@
 [
   {
     "city": "基隆市",
-    "title": "申請中開孔 WH11511006  ",
-    "distriction": "安樂區",
-    "address": "基金三路",
-    "pipeType": "開孔",
-    "constructionType": "開孔案件",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "WH11511006  ",
-    "licenseNumber": "WH11511006-01",
-    "applicant": "中華電信股份有限公司基隆營運處",
-    "contractor": {
-      "name": "宏冠創新科技股份有限公司",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 25.156712167770817,
-      "lng": 121.69591332512641,
-      "polygon": null
-    }
-  },
-  {
-    "city": "基隆市",
-    "title": "申請中開孔 WH11511006  ",
-    "distriction": "安樂區",
-    "address": "基金三路",
-    "pipeType": "開孔",
-    "constructionType": "開孔案件",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "WH11511006  ",
-    "licenseNumber": "WH11511006-01",
-    "applicant": "中華電信股份有限公司基隆營運處",
-    "contractor": {
-      "name": "宏冠創新科技股份有限公司",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 25.156662807247695,
-      "lng": 121.69572722400157,
-      "polygon": null
-    }
-  },
-  {
-    "city": "基隆市",
-    "title": "申請中開孔 WH11511006  ",
-    "distriction": "安樂區",
-    "address": "基金三路",
-    "pipeType": "開孔",
-    "constructionType": "開孔案件",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "WH11511006  ",
-    "licenseNumber": "WH11511006-01",
-    "applicant": "中華電信股份有限公司基隆營運處",
-    "contractor": {
-      "name": "宏冠創新科技股份有限公司",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 25.156287821623927,
-      "lng": 121.69606178192988,
-      "polygon": null
-    }
-  },
-  {
-    "city": "基隆市",
-    "title": "申請中開孔 WH11511006  ",
-    "distriction": "安樂區",
-    "address": "基金三路",
-    "pipeType": "開孔",
-    "constructionType": "開孔案件",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "WH11511006  ",
-    "licenseNumber": "WH11511006-01",
-    "applicant": "中華電信股份有限公司基隆營運處",
-    "contractor": {
-      "name": "宏冠創新科技股份有限公司",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 25.155659347493465,
-      "lng": 121.69617596287777,
-      "polygon": null
-    }
-  },
-  {
-    "city": "基隆市",
-    "title": "申請中開孔 WH11511006  ",
-    "distriction": "安樂區",
-    "address": "基金三路",
-    "pipeType": "開孔",
-    "constructionType": "開孔案件",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "WH11511006  ",
-    "licenseNumber": "WH11511006-01",
-    "applicant": "中華電信股份有限公司基隆營運處",
-    "contractor": {
-      "name": "宏冠創新科技股份有限公司",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 25.155261325185194,
-      "lng": 121.69642391575468,
-      "polygon": null
-    }
-  },
-  {
-    "city": "基隆市",
-    "title": "申請中開孔 WH11511006  ",
-    "distriction": "安樂區",
-    "address": "基金三路",
-    "pipeType": "開孔",
-    "constructionType": "開孔案件",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "WH11511006  ",
-    "licenseNumber": "WH11511006-01",
-    "applicant": "中華電信股份有限公司基隆營運處",
-    "contractor": {
-      "name": "宏冠創新科技股份有限公司",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 25.15486865470671,
-      "lng": 121.69660198558444,
-      "polygon": null
-    }
-  },
-  {
-    "city": "基隆市",
-    "title": "申請中開孔 WH11511008  ",
+    "title": "申請中道路維護 M115020723",
     "distriction": "中正區",
-    "address": "觀海街",
-    "pipeType": "開孔",
-    "constructionType": "開孔案件",
+    "address": "自 義一路２２號 至 愛三路１９號",
+    "pipeType": "道路維護",
+    "constructionType": "維養案件",
     "workingState": "否",
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 2,
+        "day": 7
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 2,
+        "day": 7
       }
     },
-    "applicationNumber": "WH11511008  ",
-    "licenseNumber": "WH11511008-01",
-    "applicant": "中華電信股份有限公司基隆營運處",
+    "applicationNumber": "M115020723",
+    "licenseNumber": "M115020723-01",
+    "applicant": "基隆市政府工務處養護工程科",
     "contractor": {
-      "name": "安聯通電訊股份有限公司",
+      "name": "東興盛工程有限公司",
       "phone": "N/A"
     },
     "personInCharge": {
@@ -253,36 +31,36 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 25.1361042138881,
-      "lng": 121.79608016857154,
+      "lat": 25.132023097367558,
+      "lng": 121.73921241744469,
       "polygon": null
     }
   },
   {
     "city": "基隆市",
-    "title": "申請中開孔 WH11511008  ",
+    "title": "申請中道路維護 M115020723",
     "distriction": "中正區",
-    "address": "觀海街",
-    "pipeType": "開孔",
-    "constructionType": "開孔案件",
+    "address": "自 義一路２２號 至 愛三路１９號",
+    "pipeType": "道路維護",
+    "constructionType": "維養案件",
     "workingState": "否",
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 2,
+        "day": 7
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 2,
+        "day": 7
       }
     },
-    "applicationNumber": "WH11511008  ",
-    "licenseNumber": "WH11511008-01",
-    "applicant": "中華電信股份有限公司基隆營運處",
+    "applicationNumber": "M115020723",
+    "licenseNumber": "M115020723-01",
+    "applicant": "基隆市政府工務處養護工程科",
     "contractor": {
-      "name": "安聯通電訊股份有限公司",
+      "name": "東興盛工程有限公司",
       "phone": "N/A"
     },
     "personInCharge": {
@@ -290,36 +68,36 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 25.136104215658428,
-      "lng": 121.7960836035108,
+      "lat": 25.130676149417454,
+      "lng": 121.74432395318985,
       "polygon": null
     }
   },
   {
     "city": "基隆市",
-    "title": "申請中開孔 WH11511008  ",
+    "title": "申請中道路維護 M115020723",
     "distriction": "中正區",
-    "address": "觀海街",
-    "pipeType": "開孔",
-    "constructionType": "開孔案件",
+    "address": "自 義一路２２號 至 愛三路１９號",
+    "pipeType": "道路維護",
+    "constructionType": "維養案件",
     "workingState": "否",
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 2,
+        "day": 7
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 2,
+        "day": 7
       }
     },
-    "applicationNumber": "WH11511008  ",
-    "licenseNumber": "WH11511008-01",
-    "applicant": "中華電信股份有限公司基隆營運處",
+    "applicationNumber": "M115020723",
+    "licenseNumber": "M115020723-01",
+    "applicant": "基隆市政府工務處養護工程科",
     "contractor": {
-      "name": "安聯通電訊股份有限公司",
+      "name": "東興盛工程有限公司",
       "phone": "N/A"
     },
     "personInCharge": {
@@ -327,36 +105,147 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 25.1361042255478,
-      "lng": 121.79608176284925,
+      "lat": 25.127543584030626,
+      "lng": 121.74198602002635,
       "polygon": null
     }
   },
   {
     "city": "基隆市",
-    "title": "申請中開孔 WH11511010  ",
+    "title": "申請中道路維護 M115020723",
+    "distriction": "中正區",
+    "address": "自 義一路２２號 至 愛三路１９號",
+    "pipeType": "道路維護",
+    "constructionType": "維養案件",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 2,
+        "day": 7
+      },
+      "end": {
+        "year": 2026,
+        "month": 2,
+        "day": 7
+      }
+    },
+    "applicationNumber": "M115020723",
+    "licenseNumber": "M115020723-01",
+    "applicant": "基隆市政府工務處養護工程科",
+    "contractor": {
+      "name": "東興盛工程有限公司",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 25.1322381159349,
+      "lng": 121.74529718635208,
+      "polygon": null
+    }
+  },
+  {
+    "city": "基隆市",
+    "title": "申請中道路維護 M115020723",
+    "distriction": "中正區",
+    "address": "自 義一路２２號 至 愛三路１９號",
+    "pipeType": "道路維護",
+    "constructionType": "維養案件",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 2,
+        "day": 7
+      },
+      "end": {
+        "year": 2026,
+        "month": 2,
+        "day": 7
+      }
+    },
+    "applicationNumber": "M115020723",
+    "licenseNumber": "M115020723-01",
+    "applicant": "基隆市政府工務處養護工程科",
+    "contractor": {
+      "name": "東興盛工程有限公司",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 25.124267341438728,
+      "lng": 121.790036515085,
+      "polygon": null
+    }
+  },
+  {
+    "city": "基隆市",
+    "title": "申請中道路維護 M115030725",
+    "distriction": "暖暖區",
+    "address": "自 源遠路２５９號 至 源遠路２５９號",
+    "pipeType": "道路維護",
+    "constructionType": "維養案件",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 3,
+        "day": 7
+      },
+      "end": {
+        "year": 2026,
+        "month": 3,
+        "day": 7
+      }
+    },
+    "applicationNumber": "M115030725",
+    "licenseNumber": "M115030725-01",
+    "applicant": "基隆市政府工務處土木工程科",
+    "contractor": {
+      "name": "東興盛工程有限公司",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 25.098832913988016,
+      "lng": 121.75498171710709,
+      "polygon": null
+    }
+  },
+  {
+    "city": "基隆市",
+    "title": "申請中道路維護 M115030726",
     "distriction": "中山區",
-    "address": "成功二路",
-    "pipeType": "開孔",
-    "constructionType": "開孔案件",
+    "address": "自 復興路９５號 至 復興路１２１號",
+    "pipeType": "道路維護",
+    "constructionType": "維養案件",
     "workingState": "否",
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 1
+        "month": 3,
+        "day": 7
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 1
+        "month": 3,
+        "day": 7
       }
     },
-    "applicationNumber": "WH11511010  ",
-    "licenseNumber": "WH11511010-01",
-    "applicant": "台灣自來水股份有限公司第一區管理處新山給水廠",
+    "applicationNumber": "M115030726",
+    "licenseNumber": "M115030726-01",
+    "applicant": "基隆市政府工務處公有建築科",
     "contractor": {
-      "name": "正研科技企業有限公司",
+      "name": "東興盛工程有限公司",
       "phone": "N/A"
     },
     "personInCharge": {
@@ -364,36 +253,36 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 25.131033438832088,
-      "lng": 121.73553946462808,
+      "lat": 25.144991441846653,
+      "lng": 121.72628881682388,
       "polygon": null
     }
   },
   {
     "city": "基隆市",
-    "title": "申請中開孔 WH11511011  ",
-    "distriction": "信義區",
-    "address": "教忠街",
-    "pipeType": "開孔",
-    "constructionType": "開孔案件",
+    "title": "申請中道路維護 M115100828",
+    "distriction": "仁愛區",
+    "address": "自 南榮路４８５號 至 南榮路４８５號",
+    "pipeType": "道路維護",
+    "constructionType": "維養案件",
     "workingState": "否",
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 1
+        "month": 10,
+        "day": 8
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 1
+        "month": 10,
+        "day": 8
       }
     },
-    "applicationNumber": "WH11511011  ",
-    "licenseNumber": "WH11511011-01",
-    "applicant": "台灣自來水股份有限公司第一區管理處新山給水廠",
+    "applicationNumber": "M115100828",
+    "licenseNumber": "M115100828-02",
+    "applicant": "基隆市政府工務處養護工程科",
     "contractor": {
-      "name": "正研科技企業有限公司",
+      "name": "松盛營造有限公司",
       "phone": "N/A"
     },
     "personInCharge": {
@@ -401,36 +290,36 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 25.131033438831903,
-      "lng": 121.73553946462907,
+      "lat": 25.114534460614827,
+      "lng": 121.74245356786459,
       "polygon": null
     }
   },
   {
     "city": "基隆市",
-    "title": "申請中開孔 WH11511011  ",
-    "distriction": "信義區",
-    "address": "教忠街",
-    "pipeType": "開孔",
-    "constructionType": "開孔案件",
+    "title": "申請中道路維護 M115100828",
+    "distriction": "仁愛區",
+    "address": "自 南榮路４８５號 至 南榮路４８５號",
+    "pipeType": "道路維護",
+    "constructionType": "維養案件",
     "workingState": "否",
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 1
+        "month": 10,
+        "day": 8
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 1
+        "month": 10,
+        "day": 8
       }
     },
-    "applicationNumber": "WH11511011  ",
-    "licenseNumber": "WH11511011-01",
-    "applicant": "台灣自來水股份有限公司第一區管理處新山給水廠",
+    "applicationNumber": "M115100828",
+    "licenseNumber": "M115100828-02",
+    "applicant": "基隆市政府工務處養護工程科",
     "contractor": {
-      "name": "正研科技企業有限公司",
+      "name": "松盛營造有限公司",
       "phone": "N/A"
     },
     "personInCharge": {
@@ -438,16 +327,164 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 25.133610007933886,
-      "lng": 121.77731665077903,
+      "lat": 25.12911896847474,
+      "lng": 121.73973286277797,
       "polygon": null
     }
   },
   {
     "city": "基隆市",
-    "title": "申請中道路挖掘 1150700027",
-    "distriction": "暖暖區",
-    "address": "自 八堵路１５８號 至 八堵路１５８之４號",
+    "title": "申請中道路維護 M115100828",
+    "distriction": "仁愛區",
+    "address": "自 南榮路４８５號 至 南榮路４８５號",
+    "pipeType": "道路維護",
+    "constructionType": "維養案件",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 10,
+        "day": 8
+      },
+      "end": {
+        "year": 2026,
+        "month": 10,
+        "day": 8
+      }
+    },
+    "applicationNumber": "M115100828",
+    "licenseNumber": "M115100828-02",
+    "applicant": "基隆市政府工務處養護工程科",
+    "contractor": {
+      "name": "松盛營造有限公司",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 25.130200146414975,
+      "lng": 121.74241969370323,
+      "polygon": null
+    }
+  },
+  {
+    "city": "基隆市",
+    "title": "申請中道路維護 M115100828",
+    "distriction": "仁愛區",
+    "address": "自 南榮路４８５號 至 南榮路４８５號",
+    "pipeType": "道路維護",
+    "constructionType": "維養案件",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 10,
+        "day": 8
+      },
+      "end": {
+        "year": 2026,
+        "month": 10,
+        "day": 8
+      }
+    },
+    "applicationNumber": "M115100828",
+    "licenseNumber": "M115100828-02",
+    "applicant": "基隆市政府工務處養護工程科",
+    "contractor": {
+      "name": "松盛營造有限公司",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 25.130030469029464,
+      "lng": 121.7426249812931,
+      "polygon": null
+    }
+  },
+  {
+    "city": "基隆市",
+    "title": "申請中道路維護 M115100828",
+    "distriction": "仁愛區",
+    "address": "自 南榮路４８５號 至 南榮路４８５號",
+    "pipeType": "道路維護",
+    "constructionType": "維養案件",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 10,
+        "day": 8
+      },
+      "end": {
+        "year": 2026,
+        "month": 10,
+        "day": 8
+      }
+    },
+    "applicationNumber": "M115100828",
+    "licenseNumber": "M115100828-02",
+    "applicant": "基隆市政府工務處養護工程科",
+    "contractor": {
+      "name": "松盛營造有限公司",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 25.129447691062026,
+      "lng": 121.73814794907962,
+      "polygon": null
+    }
+  },
+  {
+    "city": "基隆市",
+    "title": "申請中道路維護 M115100828",
+    "distriction": "仁愛區",
+    "address": "自 南榮路４８５號 至 南榮路４８５號",
+    "pipeType": "道路維護",
+    "constructionType": "維養案件",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 10,
+        "day": 8
+      },
+      "end": {
+        "year": 2026,
+        "month": 10,
+        "day": 8
+      }
+    },
+    "applicationNumber": "M115100828",
+    "licenseNumber": "M115100828-02",
+    "applicant": "基隆市政府工務處養護工程科",
+    "contractor": {
+      "name": "松盛營造有限公司",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 25.131193896767684,
+      "lng": 121.74330647459327,
+      "polygon": null
+    }
+  },
+  {
+    "city": "基隆市",
+    "title": "已完工道路挖掘 1150800004",
+    "distriction": "中正區",
+    "address": "自 中正路１６２號 至 中正路１６４之１１號",
     "pipeType": "道路挖掘",
     "constructionType": "一般案件",
     "workingState": "否",
@@ -463,11 +500,11 @@
         "day": 30
       }
     },
-    "applicationNumber": "1150700027",
-    "licenseNumber": "1150700027-07",
+    "applicationNumber": "1150800004",
+    "licenseNumber": "1150800004-02",
     "applicant": "台灣電力股份有限公司基隆區營業處",
     "contractor": {
-      "name": "勤曜電氣工程股份有限公司",
+      "name": "墨格工程有限公司",
       "phone": "N/A"
     },
     "personInCharge": {
@@ -475,378 +512,8 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 25.103381540526374,
-      "lng": 121.72604989184309,
-      "polygon": null
-    }
-  },
-  {
-    "city": "基隆市",
-    "title": "申請中道路挖掘 1150700027",
-    "distriction": "暖暖區",
-    "address": "自 八堵路１５８號 至 八堵路１５８之４號",
-    "pipeType": "道路挖掘",
-    "constructionType": "一般案件",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150700027",
-    "licenseNumber": "1150700027-07",
-    "applicant": "台灣電力股份有限公司基隆區營業處",
-    "contractor": {
-      "name": "勤曜電氣工程股份有限公司",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 25.103116960084048,
-      "lng": 121.7258866656561,
-      "polygon": null
-    }
-  },
-  {
-    "city": "基隆市",
-    "title": "申請中道路挖掘 1150700027",
-    "distriction": "暖暖區",
-    "address": "自 八堵路１５８號 至 八堵路１５８之４號",
-    "pipeType": "道路挖掘",
-    "constructionType": "一般案件",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150700027",
-    "licenseNumber": "1150700027-07",
-    "applicant": "台灣電力股份有限公司基隆區營業處",
-    "contractor": {
-      "name": "勤曜電氣工程股份有限公司",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 25.102526071300154,
-      "lng": 121.72531150395639,
-      "polygon": null
-    }
-  },
-  {
-    "city": "基隆市",
-    "title": "申請中道路挖掘 1150700027",
-    "distriction": "暖暖區",
-    "address": "自 八堵路１５８號 至 八堵路１５８之４號",
-    "pipeType": "道路挖掘",
-    "constructionType": "一般案件",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150700027",
-    "licenseNumber": "1150700027-07",
-    "applicant": "台灣電力股份有限公司基隆區營業處",
-    "contractor": {
-      "name": "勤曜電氣工程股份有限公司",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 25.102785428936393,
-      "lng": 121.72556780866682,
-      "polygon": null
-    }
-  },
-  {
-    "city": "基隆市",
-    "title": "申請中道路挖掘 1150700029",
-    "distriction": "暖暖區",
-    "address": "自 八堵路１９３之４號 至 八堵路１５８之５號",
-    "pipeType": "道路挖掘",
-    "constructionType": "一般案件",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150700029",
-    "licenseNumber": "1150700029-08",
-    "applicant": "台灣電力股份有限公司基隆區營業處",
-    "contractor": {
-      "name": "勤曜電氣工程股份有限公司",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 25.101998543205298,
-      "lng": 121.72449887785444,
-      "polygon": null
-    }
-  },
-  {
-    "city": "基隆市",
-    "title": "申請中道路挖掘 1150700029",
-    "distriction": "暖暖區",
-    "address": "自 八堵路１９３之４號 至 八堵路１５８之５號",
-    "pipeType": "道路挖掘",
-    "constructionType": "一般案件",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150700029",
-    "licenseNumber": "1150700029-08",
-    "applicant": "台灣電力股份有限公司基隆區營業處",
-    "contractor": {
-      "name": "勤曜電氣工程股份有限公司",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 25.101816877305076,
-      "lng": 121.724192696977,
-      "polygon": null
-    }
-  },
-  {
-    "city": "基隆市",
-    "title": "申請中道路挖掘 1150700029",
-    "distriction": "暖暖區",
-    "address": "自 八堵路１９３之４號 至 八堵路１５８之５號",
-    "pipeType": "道路挖掘",
-    "constructionType": "一般案件",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150700029",
-    "licenseNumber": "1150700029-08",
-    "applicant": "台灣電力股份有限公司基隆區營業處",
-    "contractor": {
-      "name": "勤曜電氣工程股份有限公司",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 25.101593543809805,
-      "lng": 121.72382454400062,
-      "polygon": null
-    }
-  },
-  {
-    "city": "基隆市",
-    "title": "申請中道路挖掘 1150700029",
-    "distriction": "暖暖區",
-    "address": "自 八堵路１９３之４號 至 八堵路１５８之５號",
-    "pipeType": "道路挖掘",
-    "constructionType": "一般案件",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150700029",
-    "licenseNumber": "1150700029-08",
-    "applicant": "台灣電力股份有限公司基隆區營業處",
-    "contractor": {
-      "name": "勤曜電氣工程股份有限公司",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 25.101372119100457,
-      "lng": 121.72351472020377,
-      "polygon": null
-    }
-  },
-  {
-    "city": "基隆市",
-    "title": "申請中道路挖掘 1150700029",
-    "distriction": "暖暖區",
-    "address": "自 八堵路１９３之４號 至 八堵路１５８之５號",
-    "pipeType": "道路挖掘",
-    "constructionType": "一般案件",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150700029",
-    "licenseNumber": "1150700029-08",
-    "applicant": "台灣電力股份有限公司基隆區營業處",
-    "contractor": {
-      "name": "勤曜電氣工程股份有限公司",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 25.101405411085832,
-      "lng": 121.72356759968177,
-      "polygon": null
-    }
-  },
-  {
-    "city": "基隆市",
-    "title": "申請中道路挖掘 1150800009",
-    "distriction": "暖暖區",
-    "address": "自 八堵路９７號 至 八堵路９７號",
-    "pipeType": "道路挖掘",
-    "constructionType": "一般案件",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150800009",
-    "licenseNumber": "1150800009-06",
-    "applicant": "台灣電力股份有限公司基隆區營業處",
-    "contractor": {
-      "name": "勤曜電氣工程股份有限公司",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 25.10853862784095,
-      "lng": 121.73061353254393,
-      "polygon": null
-    }
-  },
-  {
-    "city": "基隆市",
-    "title": "申請中道路挖掘 1151000003",
-    "distriction": "七堵區",
-    "address": "自 泰安路75巷１０號 至 泰安路75巷１１號",
-    "pipeType": "道路挖掘",
-    "constructionType": "一般案件",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1151000003",
-    "licenseNumber": "1151000003-01",
-    "applicant": "中華電信股份有限公司基隆營運處",
-    "contractor": {
-      "name": "俍銓營造工程有限公司",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 25.087439882825368,
-      "lng": 121.71133684618663,
+      "lat": 25.138983822756128,
+      "lng": 121.75165338390413,
       "polygon": null
     }
   }
