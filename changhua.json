@@ -10,13 +10,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1131000317",
@@ -47,13 +47,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1140800291",
@@ -75,6 +75,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1150100356",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1150100356",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處溪湖營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.00547732486687,
+      "lng": 120.45269859715224,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1150400084",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -84,13 +121,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150400084",
@@ -112,7 +149,7 @@
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1150500186",
+    "title": "申請中案件 1150600290",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -121,18 +158,18 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
-    "applicationNumber": "1150500186",
+    "applicationNumber": "1150600290",
     "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處鹿港營運所",
+    "applicant": "台灣自來水股份有限公司第十一區管理處北斗營運所",
     "contractor": {
       "name": "N/A",
       "phone": "N/A"
@@ -142,8 +179,8 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 24.018602942612876,
-      "lng": 120.47648486240392,
+      "lat": 23.962279895931104,
+      "lng": 120.52664496940187,
       "polygon": null
     }
   },
@@ -158,13 +195,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150700092",
@@ -186,43 +223,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1150700276",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150700276",
-    "licenseNumber": "N/A",
-    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.039038055377656,
-      "lng": 120.50862877207118,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "申請中案件 1150700311",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -232,13 +232,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150700311",
@@ -269,13 +269,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150700315",
@@ -306,13 +306,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150700514",
@@ -343,13 +343,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150800042",
@@ -380,13 +380,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150800130",
@@ -417,13 +417,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150800154",
@@ -454,13 +454,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150800249",
@@ -482,6 +482,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1150800412",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1150800412",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處溪湖營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.959539645576694,
+      "lng": 120.46738470178758,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1150800446",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -491,13 +528,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150800446",
@@ -519,7 +556,7 @@
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1150900100",
+    "title": "申請中案件 1150900397",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -528,18 +565,18 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
-    "applicationNumber": "1150900100",
+    "applicationNumber": "1150900397",
     "licenseNumber": "N/A",
-    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "applicant": "中華電信南投營運處",
     "contractor": {
       "name": "N/A",
       "phone": "N/A"
@@ -549,45 +586,8 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 23.896726049554502,
-      "lng": 120.58475983732264,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "申請中案件 1150900209",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150900209",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理彰化給水廠",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.098122050800736,
-      "lng": 120.51441150397099,
+      "lat": 24.012856823319453,
+      "lng": 120.62682653833227,
       "polygon": null
     }
   },
@@ -602,13 +602,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000047",
@@ -639,13 +639,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000059",
@@ -676,13 +676,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000069",
@@ -713,13 +713,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000078",
@@ -750,13 +750,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000079",
@@ -787,13 +787,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000088",
@@ -824,13 +824,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000192",
@@ -861,13 +861,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000200",
@@ -898,13 +898,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000216",
@@ -935,13 +935,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000218",
@@ -972,13 +972,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000230",
@@ -1009,13 +1009,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000231",
@@ -1046,13 +1046,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000238",
@@ -1083,13 +1083,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000241",
@@ -1120,13 +1120,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000242",
@@ -1148,43 +1148,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1151000273",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1151000273",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處溪湖營運所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.9589715861561,
-      "lng": 120.41801627294198,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "申請中案件 1151000284",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -1194,13 +1157,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000284",
@@ -1231,13 +1194,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000286",
@@ -1268,13 +1231,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000287",
@@ -1305,13 +1268,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000289",
@@ -1342,13 +1305,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000296",
@@ -1370,43 +1333,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1151000297",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1151000297",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理彰化給水廠",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.109855169334153,
-      "lng": 120.53855425005688,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "申請中案件 1151000299",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -1416,13 +1342,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000299",
@@ -1444,43 +1370,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1151000310",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1151000310",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理彰化給水廠",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.063324095555366,
-      "lng": 120.51987485039976,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "申請中案件 1151000315",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -1490,13 +1379,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000315",
@@ -1518,117 +1407,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1151000321",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1151000321",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處彰化服務所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.071567032275595,
-      "lng": 120.61385689385264,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "申請中案件 1151000324",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1151000324",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處彰化服務所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.15965804696638,
-      "lng": 120.49195784330325,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "申請中案件 1151000325",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1151000325",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處彰化服務所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.160778703745418,
-      "lng": 120.48416151219378,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "申請中案件 1151000331",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -1638,13 +1416,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000331",
@@ -1675,13 +1453,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000332",
@@ -1712,13 +1490,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000333",
@@ -1749,13 +1527,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000335",
@@ -1786,13 +1564,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000338",
@@ -1823,13 +1601,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000344",
@@ -1860,13 +1638,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000345",
@@ -1897,13 +1675,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000346",
@@ -1925,6 +1703,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1151000352",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151000352",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水公司中區工程處第二工務所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.064542942288966,
+      "lng": 120.43631027033234,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1151000355",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -1934,13 +1749,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000355",
@@ -1971,13 +1786,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000358",
@@ -2008,13 +1823,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000359",
@@ -2045,13 +1860,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000367",
@@ -2082,13 +1897,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000368",
@@ -2119,13 +1934,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000369",
@@ -2156,13 +1971,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000371",
@@ -2193,13 +2008,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000387",
@@ -2230,13 +2045,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000390",
@@ -2267,13 +2082,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000391",
@@ -2304,13 +2119,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000395",
@@ -2341,13 +2156,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000397",
@@ -2369,43 +2184,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1151000398",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1151000398",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理彰化給水廠",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.09491825933124,
-      "lng": 120.5367416417457,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "申請中案件 1151000399",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -2415,13 +2193,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000399",
@@ -2452,13 +2230,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000400",
@@ -2489,13 +2267,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000402",
@@ -2526,13 +2304,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000410",
@@ -2563,13 +2341,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000414",
@@ -2600,13 +2378,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000417",
@@ -2628,80 +2406,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1151000418",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1151000418",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處溪湖營運所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.961180121745947,
-      "lng": 120.47032478539451,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "申請中案件 1151000420",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1151000420",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處溪湖營運所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.01468065277068,
-      "lng": 120.50464278475872,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "申請中案件 1151000423",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -2711,13 +2415,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000423",
@@ -2748,13 +2452,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000426",
@@ -2785,13 +2489,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000430",
@@ -2822,13 +2526,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000434",
@@ -2859,13 +2563,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000438",
@@ -2896,13 +2600,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000440",
@@ -2933,13 +2637,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000442",
@@ -2970,13 +2674,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000443",
@@ -3007,13 +2711,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000444",
@@ -3044,13 +2748,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000445",
@@ -3081,13 +2785,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000446",
@@ -3118,13 +2822,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000447",
@@ -3155,13 +2859,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100010",
@@ -3183,43 +2887,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1151100011",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1151100011",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處彰化服務所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.08469276122828,
-      "lng": 120.60422927443776,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "申請中案件 1151100015",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -3229,13 +2896,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100015",
@@ -3266,13 +2933,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100019",
@@ -3294,6 +2961,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1151100025",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100025",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處北斗營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.903768093333642,
+      "lng": 120.51130782811711,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1151100037",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -3303,13 +3007,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100037",
@@ -3331,6 +3035,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1151100043",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100043",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.087574313587208,
+      "lng": 120.53477779839176,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1151100045",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -3340,13 +3081,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100045",
@@ -3377,13 +3118,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100064",
@@ -3414,13 +3155,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100080",
@@ -3442,43 +3183,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1151100082",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1151100082",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處溪湖營運所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.97127578852693,
-      "lng": 120.45855848493542,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "申請中案件 1151100084",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -3488,13 +3192,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100084",
@@ -3525,13 +3229,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100089",
@@ -3562,13 +3266,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100095",
@@ -3599,13 +3303,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100096",
@@ -3636,13 +3340,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100104",
@@ -3673,13 +3377,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100105",
@@ -3701,6 +3405,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1151100107",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100107",
+    "licenseNumber": "N/A",
+    "applicant": "欣彰天然氣股份公司",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.850074559866222,
+      "lng": 120.50206411952138,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1151100109",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -3710,13 +3451,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100109",
@@ -3747,13 +3488,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100111",
@@ -3784,13 +3525,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100112",
@@ -3812,7 +3553,7 @@
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1151100139",
+    "title": "申請中案件 1151100131",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -3821,18 +3562,18 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
-    "applicationNumber": "1151100139",
+    "applicationNumber": "1151100131",
     "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理彰化給水廠",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
     "contractor": {
       "name": "N/A",
       "phone": "N/A"
@@ -3842,45 +3583,8 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 24.08212950117014,
-      "lng": 120.55230052280596,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "申請中案件 1151100140",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1151100140",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理彰化給水廠",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.070361008395427,
-      "lng": 120.54018569181892,
+      "lat": 23.993147782429656,
+      "lng": 120.5437957016784,
       "polygon": null
     }
   },
@@ -3895,13 +3599,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100147",
@@ -3923,6 +3627,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1151100150",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100150",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處溪湖營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.954073346231432,
+      "lng": 120.47777220409218,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1151100151",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -3932,13 +3673,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100151",
@@ -3969,13 +3710,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100155",
@@ -4006,13 +3747,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100157",
@@ -4043,13 +3784,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100166",
@@ -4071,6 +3812,117 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1151100170",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100170",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信南投營運處",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.019545179728237,
+      "lng": 120.6272121692664,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151100176",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100176",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處北斗營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.92697484834062,
+      "lng": 120.53254031572853,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151100181",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100181",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處北斗營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.88171336715338,
+      "lng": 120.45888724384493,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1151100183",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -4080,13 +3932,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100183",
@@ -4108,7 +3960,7 @@
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1151100193",
+    "title": "申請中案件 1151100186",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -4117,18 +3969,18 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
-    "applicationNumber": "1151100193",
+    "applicationNumber": "1151100186",
     "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處二林營運所",
+    "applicant": "台灣自來水股份有限公司第十一區管理處北斗營運所",
     "contractor": {
       "name": "N/A",
       "phone": "N/A"
@@ -4138,14 +3990,14 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 24.012727156934027,
-      "lng": 120.3749345680281,
+      "lat": 23.88057714848419,
+      "lng": 120.5472441999818,
       "polygon": null
     }
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1151100194",
+    "title": "申請中案件 1151100189",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -4154,18 +4006,18 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
-    "applicationNumber": "1151100194",
+    "applicationNumber": "1151100189",
     "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處二林營運所",
+    "applicant": "台灣自來水股份有限公司第十一區管理處溪湖營運所",
     "contractor": {
       "name": "N/A",
       "phone": "N/A"
@@ -4175,8 +4027,119 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 23.850870638326473,
-      "lng": 120.39393440143182,
+      "lat": 23.93310279827524,
+      "lng": 120.47520204032602,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151100190",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100190",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處溪湖營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.995706138035825,
+      "lng": 120.47800356469278,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151100191",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100191",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處溪湖營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.95468086553799,
+      "lng": 120.41965169401816,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151100192",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100192",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處溪湖營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.954319861724656,
+      "lng": 120.42216454251212,
       "polygon": null
     }
   },
@@ -4191,13 +4154,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100197",
@@ -4228,13 +4191,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100198",
@@ -4265,13 +4228,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100209",
@@ -4302,13 +4265,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100212",
@@ -4330,7 +4293,7 @@
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1151100213",
+    "title": "申請中案件 1151100231",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -4339,18 +4302,18 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
-    "applicationNumber": "1151100213",
+    "applicationNumber": "1151100231",
     "licenseNumber": "N/A",
-    "applicant": "欣林天然氣股份公司",
+    "applicant": "台灣自來水股份有限公司第十一區管理處北斗營運所",
     "contractor": {
       "name": "N/A",
       "phone": "N/A"
@@ -4360,45 +4323,8 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 23.957213829520466,
-      "lng": 120.58475447017283,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "申請中案件 1151100215",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1151100215",
-    "licenseNumber": "N/A",
-    "applicant": "欣林天然氣股份公司",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.963449387993407,
-      "lng": 120.58479963717853,
+      "lat": 23.854424565485996,
+      "lng": 120.52477320998439,
       "polygon": null
     }
   },
@@ -4413,13 +4339,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100235",
@@ -4441,6 +4367,80 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1151100238",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100238",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處北斗營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.924948230129985,
+      "lng": 120.5229826360074,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151100241",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100241",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處北斗營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.89944826957682,
+      "lng": 120.54967517630249,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1151100249",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -4450,13 +4450,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100249",
@@ -4487,13 +4487,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100250",
@@ -4515,6 +4515,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1151100255",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100255",
+    "licenseNumber": "N/A",
+    "applicant": "台灣電力股份有限公司中區施工處",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.990483279305117,
+      "lng": 120.55259096776464,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1151100259",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -4524,13 +4561,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100259",
@@ -4561,13 +4598,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100260",
@@ -4598,13 +4635,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100262",
@@ -4626,6 +4663,80 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1151100264",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100264",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信南投營運處",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.01502627663467,
+      "lng": 120.62617977332114,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151100271",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100271",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.960832230529604,
+      "lng": 120.3745472060748,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1151100272",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -4635,13 +4746,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100272",
@@ -4672,13 +4783,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100273",
@@ -4700,6 +4811,154 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1151100275",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100275",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處北斗營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.939038688550472,
+      "lng": 120.52200026995071,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151100280",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100280",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.11161680205038,
+      "lng": 120.50823165830099,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151100282",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100282",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處溪湖營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.95405778647842,
+      "lng": 120.43435807302487,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151100283",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100283",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.90007836804399,
+      "lng": 120.58861399994852,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1151100285",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -4709,13 +4968,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100285",
@@ -4737,6 +4996,154 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1151100286",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100286",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處溪湖營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.975203122385476,
+      "lng": 120.44965057434108,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151100292",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100292",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處北斗營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.849752336731136,
+      "lng": 120.50134232084802,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151100293",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100293",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.97680498635474,
+      "lng": 120.4870952885658,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151100297",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100297",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.999296461643556,
+      "lng": 120.54495631206606,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1151100302",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -4746,13 +5153,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100302",
@@ -4774,6 +5181,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1151100306",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100306",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.972282428099188,
+      "lng": 120.57197907089935,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1151100308",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -4783,13 +5227,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100308",
@@ -4811,6 +5255,80 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1151100313",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100313",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.95450423840326,
+      "lng": 120.55851005886723,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151100314",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100314",
+    "licenseNumber": "N/A",
+    "applicant": "欣彰天然氣股份公司",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.989458942641985,
+      "lng": 120.56806132845675,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1151100317",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -4820,13 +5338,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100317",
@@ -4857,13 +5375,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100334",
@@ -4885,6 +5403,191 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1151100359",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100359",
+    "licenseNumber": "N/A",
+    "applicant": "欣彰天然氣股份公司",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.901587448806513,
+      "lng": 120.35545941882648,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151100360",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100360",
+    "licenseNumber": "N/A",
+    "applicant": "欣彰天然氣股份公司",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.86873175873156,
+      "lng": 120.53686347587336,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151100361",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100361",
+    "licenseNumber": "N/A",
+    "applicant": "欣彰天然氣股份公司",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.90041274664445,
+      "lng": 120.36408930545164,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151100373",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100373",
+    "licenseNumber": "N/A",
+    "applicant": "欣彰天然氣股份公司",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.907686559978487,
+      "lng": 120.3452916835425,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151100377",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100377",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.958909995010593,
+      "lng": 120.57213874584531,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1151100389",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -4894,13 +5597,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100389",
@@ -4922,6 +5625,80 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1151100391",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100391",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.856875070997813,
+      "lng": 120.42666710407639,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151100396",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100396",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.0811880727452,
+      "lng": 120.50357466705452,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1151100399",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -4931,13 +5708,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100399",
@@ -4959,6 +5736,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1151100402",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100402",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處二林營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.897791015263486,
+      "lng": 120.37986133796282,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1151100413",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -4968,13 +5782,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100413",
@@ -5005,13 +5819,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100419",
@@ -5033,6 +5847,80 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1151100441",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100441",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處花壇營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.993137329738868,
+      "lng": 120.54389000491675,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151100447",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100447",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.895365109173646,
+      "lng": 120.37708491968729,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1151100449",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -5042,13 +5930,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100449",
@@ -5079,13 +5967,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100462",
@@ -5107,6 +5995,80 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1151100465",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100465",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.069979200148815,
+      "lng": 120.52934433459872,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151100466",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100466",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.793735213217655,
+      "lng": 120.63546721313939,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1151100468",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -5116,13 +6078,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100468",
@@ -5144,6 +6106,80 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1151100469",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100469",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.94396620542691,
+      "lng": 120.38334619158809,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151100480",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100480",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.94930409977527,
+      "lng": 120.55075323706771,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1151100489",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -5153,13 +6189,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100489",
@@ -5181,27 +6217,27 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1121100364",
+    "title": "申請中案件 1151100490",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
-    "constructionType": "預定施工",
+    "constructionType": "申請中",
     "workingState": "否",
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
-    "applicationNumber": "1121100364",
+    "applicationNumber": "1151100490",
     "licenseNumber": "N/A",
-    "applicant": "台灣自來水公司中區工程處第二工務所",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
     "contractor": {
       "name": "N/A",
       "phone": "N/A"
@@ -5211,8 +6247,156 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 24.019424896456044,
-      "lng": 120.50441308545018,
+      "lat": 23.94005366265057,
+      "lng": 120.51487795432477,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151100526",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100526",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.858819993945552,
+      "lng": 120.42373748731951,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151200007",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151200007",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.043350642284256,
+      "lng": 120.39439573786593,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151200008",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151200008",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.15081027567744,
+      "lng": 120.48666141873261,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "預定施工案件 1100400002",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1100400002",
+    "licenseNumber": "N/A",
+    "applicant": "欣彰天然氣股份公司",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.057767585899036,
+      "lng": 120.53542741507775,
       "polygon": null
     }
   },
@@ -5227,13 +6411,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1140400056",
@@ -5255,43 +6439,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1141100478",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1141100478",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處二水營運所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.825549487739202,
-      "lng": 120.59405553831125,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1150100345",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -5301,13 +6448,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150100345",
@@ -5338,13 +6485,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150100483",
@@ -5366,80 +6513,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1150200049",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150200049",
-    "licenseNumber": "N/A",
-    "applicant": "台灣電力股份有限公司中區施工處",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.971782995980202,
-      "lng": 120.5120666466165,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "預定施工案件 1150200211",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150200211",
-    "licenseNumber": "N/A",
-    "applicant": "台灣電力股份有限公司中區施工處",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.986935372871958,
-      "lng": 120.54051519453482,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1150200275",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -5449,13 +6522,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150200275",
@@ -5486,13 +6559,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150300274",
@@ -5523,13 +6596,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150300307",
@@ -5551,6 +6624,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1150300359",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1150300359",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處二林營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.933561209951502,
+      "lng": 120.40652600798725,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1150400481",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -5560,13 +6670,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150400481",
@@ -5597,13 +6707,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150500078",
@@ -5625,7 +6735,7 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1150500182",
+    "title": "預定施工案件 1150500079",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -5634,18 +6744,18 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
-    "applicationNumber": "1150500182",
+    "applicationNumber": "1150500079",
     "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處鹿港營運所",
+    "applicant": "台灣自來水股份有限公司第十一區管理處花壇營運所",
     "contractor": {
       "name": "N/A",
       "phone": "N/A"
@@ -5655,119 +6765,8 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 24.03946045963425,
-      "lng": 120.40687693345433,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "預定施工案件 1150500199",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150500199",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處鹿港營運所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.055618129451158,
-      "lng": 120.43185295284155,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "預定施工案件 1150500202",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150500202",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處鹿港營運所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.04926307681338,
-      "lng": 120.43909927405657,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "預定施工案件 1150500207",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150500207",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處鹿港營運所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.074979645035476,
-      "lng": 120.45477417095539,
+      "lat": 24.011086150677773,
+      "lng": 120.64511397343638,
       "polygon": null
     }
   },
@@ -5782,13 +6781,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150500281",
@@ -5819,13 +6818,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150500282",
@@ -5856,13 +6855,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150500455",
@@ -5893,13 +6892,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150500467",
@@ -5930,13 +6929,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150600003",
@@ -5958,43 +6957,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1150600015",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150600015",
-    "licenseNumber": "N/A",
-    "applicant": "欣彰天然氣股份公司",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.052739959374396,
-      "lng": 120.43063482169401,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1150600121",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -6004,13 +6966,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150600121",
@@ -6032,7 +6994,7 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1150600244",
+    "title": "預定施工案件 1150600239",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -6041,18 +7003,18 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
-    "applicationNumber": "1150600244",
+    "applicationNumber": "1150600239",
     "licenseNumber": "N/A",
-    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "applicant": "台灣電力股份有限公司彰化區營業處",
     "contractor": {
       "name": "N/A",
       "phone": "N/A"
@@ -6062,8 +7024,8 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 23.950671716229518,
-      "lng": 120.54697169853841,
+      "lat": 24.08451422395857,
+      "lng": 120.46003120758267,
       "polygon": null
     }
   },
@@ -6078,13 +7040,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150700042",
@@ -6106,7 +7068,7 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1150700223",
+    "title": "預定施工案件 1150700101",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -6115,18 +7077,18 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
-    "applicationNumber": "1150700223",
+    "applicationNumber": "1150700101",
     "licenseNumber": "N/A",
-    "applicant": "星能股份有限公司",
+    "applicant": "台灣電力股份有限公司彰化區營業處",
     "contractor": {
       "name": "N/A",
       "phone": "N/A"
@@ -6136,8 +7098,8 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 24.000075833574407,
-      "lng": 120.36758229480434,
+      "lat": 23.840137214141784,
+      "lng": 120.42635533478422,
       "polygon": null
     }
   },
@@ -6152,13 +7114,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150700258",
@@ -6189,13 +7151,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150700270",
@@ -6226,13 +7188,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150700318",
@@ -6254,7 +7216,7 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1150700396",
+    "title": "預定施工案件 1150700366",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -6263,18 +7225,18 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
-    "applicationNumber": "1150700396",
+    "applicationNumber": "1150700366",
     "licenseNumber": "N/A",
-    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "applicant": "台灣電力股份有限公司彰化區營業處",
     "contractor": {
       "name": "N/A",
       "phone": "N/A"
@@ -6284,8 +7246,8 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 23.965368557244073,
-      "lng": 120.56271714475709,
+      "lat": 23.892912659785246,
+      "lng": 120.33754732051108,
       "polygon": null
     }
   },
@@ -6300,13 +7262,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150700413",
@@ -6328,43 +7290,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1150700432",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150700432",
-    "licenseNumber": "N/A",
-    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.956271923335756,
-      "lng": 120.58719393559201,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1150800014",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -6374,13 +7299,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150800014",
@@ -6411,13 +7336,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150800093",
@@ -6448,13 +7373,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150800129",
@@ -6485,13 +7410,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150800153",
@@ -6513,7 +7438,7 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1150800206",
+    "title": "預定施工案件 1150800196",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -6522,18 +7447,18 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
-    "applicationNumber": "1150800206",
+    "applicationNumber": "1150800196",
     "licenseNumber": "N/A",
-    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "applicant": "台灣電力股份有限公司彰化區營業處",
     "contractor": {
       "name": "N/A",
       "phone": "N/A"
@@ -6543,45 +7468,8 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 23.93706780168234,
-      "lng": 120.5127627966117,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "預定施工案件 1150800210",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150800210",
-    "licenseNumber": "N/A",
-    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.954254572194824,
-      "lng": 120.54103139832051,
+      "lat": 24.06999062211776,
+      "lng": 120.48858427741695,
       "polygon": null
     }
   },
@@ -6596,13 +7484,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150800212",
@@ -6624,7 +7512,7 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1150800315",
+    "title": "預定施工案件 1150800299",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -6633,18 +7521,18 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
-    "applicationNumber": "1150800315",
+    "applicationNumber": "1150800299",
     "licenseNumber": "N/A",
-    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "applicant": "台灣自來水股份有限公司第十一區管理處鹿港營運所",
     "contractor": {
       "name": "N/A",
       "phone": "N/A"
@@ -6654,8 +7542,119 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 23.962695859784848,
-      "lng": 120.48404889013598,
+      "lat": 24.05256230494096,
+      "lng": 120.44287753408645,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "預定施工案件 1150800302",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1150800302",
+    "licenseNumber": "N/A",
+    "applicant": "台灣電力股份有限公司彰化區營業處",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.043555721898155,
+      "lng": 120.54809825724529,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "預定施工案件 1150800318",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1150800318",
+    "licenseNumber": "N/A",
+    "applicant": "台灣電力股份有限公司彰化區營業處",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.876912054359824,
+      "lng": 120.49875396097553,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "預定施工案件 1150800343",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1150800343",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處彰化服務所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.08379971922939,
+      "lng": 120.57691528225376,
       "polygon": null
     }
   },
@@ -6670,13 +7669,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150800371",
@@ -6707,13 +7706,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150800406",
@@ -6735,43 +7734,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1150800413",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150800413",
-    "licenseNumber": "N/A",
-    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.95055577008366,
-      "lng": 120.5702062147559,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1150800468",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -6781,13 +7743,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150800468",
@@ -6818,13 +7780,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150800482",
@@ -6846,6 +7808,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1150800483",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1150800483",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.088274037406315,
+      "lng": 120.5653142108046,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1150800484",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -6855,13 +7854,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150800484",
@@ -6883,6 +7882,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1150800494",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1150800494",
+    "licenseNumber": "N/A",
+    "applicant": "欣彰天然氣股份公司",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.095945837229266,
+      "lng": 120.532784458706,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1150800505",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -6892,13 +7928,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150800505",
@@ -6929,13 +7965,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150800513",
@@ -6966,13 +8002,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150800516",
@@ -6994,6 +8030,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1150900028",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1150900028",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.070584136985662,
+      "lng": 120.52586097148377,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1150900047",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -7003,13 +8076,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150900047",
@@ -7040,13 +8113,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150900060",
@@ -7077,13 +8150,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150900098",
@@ -7114,13 +8187,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150900125",
@@ -7142,43 +8215,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1150900127",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150900127",
-    "licenseNumber": "N/A",
-    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.959605948233857,
-      "lng": 120.48013816901324,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1150900136",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -7188,13 +8224,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150900136",
@@ -7225,13 +8261,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150900155",
@@ -7262,13 +8298,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150900156",
@@ -7290,6 +8326,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1150900163",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1150900163",
+    "licenseNumber": "N/A",
+    "applicant": "台灣電力股份有限公司彰化區營業處",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.926215935813516,
+      "lng": 120.45822263112535,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1150900169",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -7299,13 +8372,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150900169",
@@ -7327,43 +8400,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1150900181",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150900181",
-    "licenseNumber": "N/A",
-    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.09555428535523,
-      "lng": 120.53183214776791,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1150900226",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -7373,13 +8409,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150900226",
@@ -7401,7 +8437,7 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1150900235",
+    "title": "預定施工案件 1150900237",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -7410,18 +8446,18 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
-    "applicationNumber": "1150900235",
+    "applicationNumber": "1150900237",
     "licenseNumber": "N/A",
-    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "applicant": "台灣電力股份有限公司彰化區營業處",
     "contractor": {
       "name": "N/A",
       "phone": "N/A"
@@ -7431,45 +8467,8 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 23.92289669545934,
-      "lng": 120.55173284011349,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "預定施工案件 1150900247",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150900247",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處北斗營運所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.89311850483755,
-      "lng": 120.45665147286665,
+      "lat": 24.099063045508068,
+      "lng": 120.54217016918263,
       "polygon": null
     }
   },
@@ -7484,13 +8483,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150900283",
@@ -7521,13 +8520,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150900286",
@@ -7558,13 +8557,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150900293",
@@ -7595,13 +8594,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150900308",
@@ -7632,13 +8631,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150900337",
@@ -7669,13 +8668,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150900338",
@@ -7697,43 +8696,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1150900339",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150900339",
-    "licenseNumber": "N/A",
-    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.950513143859844,
-      "lng": 120.57020056765467,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1150900340",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -7743,13 +8705,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150900340",
@@ -7780,13 +8742,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150900357",
@@ -7817,13 +8779,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150900386",
@@ -7845,43 +8807,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1150900398",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150900398",
-    "licenseNumber": "N/A",
-    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.10870635589927,
-      "lng": 120.50559108554637,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1150900416",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -7891,13 +8816,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150900416",
@@ -7919,6 +8844,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1150900454",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1150900454",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處花壇營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.015955798265114,
+      "lng": 120.54645862397663,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1150900456",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -7928,13 +8890,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150900456",
@@ -7965,13 +8927,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000017",
@@ -8002,13 +8964,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000033",
@@ -8039,13 +9001,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000039",
@@ -8076,13 +9038,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000043",
@@ -8113,13 +9075,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000049",
@@ -8141,43 +9103,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1151000081",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1151000081",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處北斗營運所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.885799741778477,
-      "lng": 120.46961861688385,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1151000082",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -8187,13 +9112,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000082",
@@ -8224,13 +9149,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000083",
@@ -8252,6 +9177,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1151000085",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151000085",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.058001119706628,
+      "lng": 120.4456591988915,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1151000095",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -8261,13 +9223,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000095",
@@ -8298,13 +9260,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000121",
@@ -8335,13 +9297,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000138",
@@ -8363,6 +9325,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1151000143",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151000143",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.8898693589309,
+      "lng": 120.4576997266101,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1151000150",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -8372,13 +9371,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000150",
@@ -8409,13 +9408,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000153",
@@ -8446,13 +9445,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000157",
@@ -8483,13 +9482,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000161",
@@ -8520,13 +9519,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000162",
@@ -8557,13 +9556,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000163",
@@ -8585,6 +9584,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1151000172",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151000172",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.925663524714935,
+      "lng": 120.59654901640309,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1151000179",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -8594,13 +9630,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000179",
@@ -8631,13 +9667,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000187",
@@ -8668,13 +9704,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000189",
@@ -8696,7 +9732,7 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1151000225",
+    "title": "預定施工案件 1151000195",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -8705,18 +9741,18 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
-    "applicationNumber": "1151000225",
+    "applicationNumber": "1151000195",
     "licenseNumber": "N/A",
-    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
     "contractor": {
       "name": "N/A",
       "phone": "N/A"
@@ -8726,14 +9762,14 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 24.091792859995852,
-      "lng": 120.54466842704167,
+      "lat": 23.882951449746958,
+      "lng": 120.58210938680615,
       "polygon": null
     }
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1151000233",
+    "title": "預定施工案件 1151000214",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -8742,18 +9778,18 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
-    "applicationNumber": "1151000233",
+    "applicationNumber": "1151000214",
     "licenseNumber": "N/A",
-    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
     "contractor": {
       "name": "N/A",
       "phone": "N/A"
@@ -8763,8 +9799,8 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 24.057767087647214,
-      "lng": 120.53621001738945,
+      "lat": 23.91538089165296,
+      "lng": 120.46200212013582,
       "polygon": null
     }
   },
@@ -8779,13 +9815,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000236",
@@ -8816,13 +9852,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000237",
@@ -8853,13 +9889,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000239",
@@ -8890,13 +9926,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000253",
@@ -8927,13 +9963,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000256",
@@ -8964,13 +10000,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000257",
@@ -8992,43 +10028,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1151000268",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1151000268",
-    "licenseNumber": "N/A",
-    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.083339155713038,
-      "lng": 120.59287148809628,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1151000269",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -9038,13 +10037,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000269",
@@ -9075,13 +10074,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000271",
@@ -9112,13 +10111,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000272",
@@ -9149,13 +10148,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000274",
@@ -9186,13 +10185,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000278",
@@ -9214,6 +10213,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1151000288",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151000288",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.806722265934244,
+      "lng": 120.61854940959981,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1151000302",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -9223,13 +10259,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000302",
@@ -9260,13 +10296,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000304",
@@ -9297,13 +10333,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000305",
@@ -9334,13 +10370,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000308",
@@ -9371,13 +10407,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000322",
@@ -9399,6 +10435,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1151000326",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151000326",
+    "licenseNumber": "N/A",
+    "applicant": "台灣電力股份有限公司南投區營業處",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.01517277221482,
+      "lng": 120.62947438407198,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1151000334",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -9408,13 +10481,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000334",
@@ -9445,13 +10518,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000336",
@@ -9482,13 +10555,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000337",
@@ -9510,6 +10583,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1151000339",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151000339",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.88827496392891,
+      "lng": 120.45885621499714,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1151000348",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -9519,13 +10629,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000348",
@@ -9556,13 +10666,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000350",
@@ -9584,7 +10694,7 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1151000405",
+    "title": "預定施工案件 1151000362",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -9593,18 +10703,18 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
-    "applicationNumber": "1151000405",
+    "applicationNumber": "1151000362",
     "licenseNumber": "N/A",
-    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
+    "applicant": "台灣自來水股份有限公司第十一區管理彰化給水廠",
     "contractor": {
       "name": "N/A",
       "phone": "N/A"
@@ -9614,8 +10724,45 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 24.051234634957556,
-      "lng": 120.506220344051,
+      "lat": 24.068214744732416,
+      "lng": 120.6144965350598,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "預定施工案件 1151000386",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151000386",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.95241025641524,
+      "lng": 120.5581587788413,
       "polygon": null
     }
   },
@@ -9630,13 +10777,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000407",
@@ -9658,6 +10805,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1151000409",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151000409",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.9680491519016,
+      "lng": 120.56174218860134,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1151000412",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -9667,13 +10851,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000412",
@@ -9695,6 +10879,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1151000427",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151000427",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.873903029319816,
+      "lng": 120.51637466222714,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1151000441",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -9704,13 +10925,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000441",
@@ -9741,13 +10962,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100001",
@@ -9778,13 +10999,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100024",
@@ -9815,13 +11036,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100027",
@@ -9852,13 +11073,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100028",
@@ -9880,7 +11101,7 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1151100051",
+    "title": "預定施工案件 1151100044",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -9889,16 +11110,16 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
-    "applicationNumber": "1151100051",
+    "applicationNumber": "1151100044",
     "licenseNumber": "N/A",
     "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
     "contractor": {
@@ -9910,8 +11131,8 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 24.06276326645117,
-      "lng": 120.54292487236872,
+      "lat": 24.009510217413425,
+      "lng": 120.40893828698334,
       "polygon": null
     }
   },
@@ -9926,13 +11147,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100077",
@@ -9963,13 +11184,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100086",
@@ -10000,13 +11221,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100098",
@@ -10028,6 +11249,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1151100099",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100099",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處彰化服務所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.084173256083368,
+      "lng": 120.57694863086752,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1151100101",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -10037,13 +11295,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100101",
@@ -10074,13 +11332,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100173",
@@ -10111,13 +11369,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100175",
@@ -10148,13 +11406,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100177",
@@ -10185,13 +11443,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100178",
@@ -10222,13 +11480,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100208",
@@ -10250,6 +11508,80 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1151100256",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100256",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處二水營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.835670809964284,
+      "lng": 120.59830718053098,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "預定施工案件 1151100258",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100258",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.11267012942288,
+      "lng": 120.5001666830085,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1151100269",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -10259,13 +11591,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100269",
@@ -10287,6 +11619,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1151100290",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100290",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處二水營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.863553109260376,
+      "lng": 120.58089858018718,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1151100296",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -10296,13 +11665,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100296",
@@ -10324,6 +11693,117 @@
   },
   {
     "city": "彰化縣",
+    "title": "今日施工案件 1150200049",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "今日施工",
+    "workingState": "是",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1150200049",
+    "licenseNumber": "N/A",
+    "applicant": "台灣電力股份有限公司中區施工處",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.971782995980202,
+      "lng": 120.5120666466165,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "今日施工案件 1150200211",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "今日施工",
+    "workingState": "是",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1150200211",
+    "licenseNumber": "N/A",
+    "applicant": "台灣電力股份有限公司中區施工處",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.986935372871958,
+      "lng": 120.54051519453482,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "今日施工案件 1150200330",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "今日施工",
+    "workingState": "是",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1150200330",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.083206558664497,
+      "lng": 120.44245407077445,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "今日施工案件 1150300240",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -10333,13 +11813,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150300240",
@@ -10361,43 +11841,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "今日施工案件 1150300359",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "今日施工",
-    "workingState": "是",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1150300359",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處二林營運所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.933561209951502,
-      "lng": 120.40652600798725,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "今日施工案件 1150800110",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -10407,13 +11850,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150800110",
@@ -10435,6 +11878,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "今日施工案件 1150800286",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "今日施工",
+    "workingState": "是",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1150800286",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.11841322749955,
+      "lng": 120.5208824533105,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "今日施工案件 1150800487",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -10444,13 +11924,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150800487",
@@ -10472,7 +11952,7 @@
   },
   {
     "city": "彰化縣",
-    "title": "今日施工案件 1150900276",
+    "title": "今日施工案件 1150900181",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -10481,18 +11961,18 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
-    "applicationNumber": "1150900276",
+    "applicationNumber": "1150900181",
     "licenseNumber": "N/A",
-    "applicant": "欣彰天然氣股份公司",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
     "contractor": {
       "name": "N/A",
       "phone": "N/A"
@@ -10502,8 +11982,8 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 24.134803496287503,
-      "lng": 120.4625422785775,
+      "lat": 24.09555428535523,
+      "lng": 120.53183214776791,
       "polygon": null
     }
   },
@@ -10518,13 +11998,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150900276",
@@ -10555,13 +12035,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1150900294",
@@ -10583,6 +12063,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "今日施工案件 1150900398",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "今日施工",
+    "workingState": "是",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1150900398",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.10870635589927,
+      "lng": 120.50559108554637,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "今日施工案件 1151000123",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -10592,13 +12109,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000123",
@@ -10620,6 +12137,80 @@
   },
   {
     "city": "彰化縣",
+    "title": "今日施工案件 1151000225",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "今日施工",
+    "workingState": "是",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151000225",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.091792859995852,
+      "lng": 120.54466842704167,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "今日施工案件 1151000233",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "今日施工",
+    "workingState": "是",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151000233",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.057767087647214,
+      "lng": 120.53621001738945,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "今日施工案件 1151000254",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -10629,13 +12220,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151000254",
@@ -10657,7 +12248,7 @@
   },
   {
     "city": "彰化縣",
-    "title": "今日施工案件 1151000326",
+    "title": "今日施工案件 1151000268",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -10666,18 +12257,18 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
-    "applicationNumber": "1151000326",
+    "applicationNumber": "1151000268",
     "licenseNumber": "N/A",
-    "applicant": "台灣電力股份有限公司南投區營業處",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
     "contractor": {
       "name": "N/A",
       "phone": "N/A"
@@ -10687,14 +12278,14 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 24.01517277221482,
-      "lng": 120.62947438407198,
+      "lat": 24.083339155713038,
+      "lng": 120.59287148809628,
       "polygon": null
     }
   },
   {
     "city": "彰化縣",
-    "title": "今日施工案件 1151000362",
+    "title": "今日施工案件 1151000405",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -10703,18 +12294,18 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
-    "applicationNumber": "1151000362",
+    "applicationNumber": "1151000405",
     "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理彰化給水廠",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
     "contractor": {
       "name": "N/A",
       "phone": "N/A"
@@ -10724,45 +12315,8 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 24.068214744732416,
-      "lng": 120.6144965350598,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "今日施工案件 1151000362",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "今日施工",
-    "workingState": "是",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      },
-      "end": {
-        "year": 2026,
-        "month": 11,
-        "day": 30
-      }
-    },
-    "applicationNumber": "1151000362",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理彰化給水廠",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.068214744732416,
-      "lng": 120.6144965350598,
+      "lat": 24.051234634957556,
+      "lng": 120.506220344051,
       "polygon": null
     }
   },
@@ -10777,13 +12331,13 @@
     "date": {
       "start": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       },
       "end": {
         "year": 2026,
-        "month": 11,
-        "day": 30
+        "month": 12,
+        "day": 1
       }
     },
     "applicationNumber": "1151100049",
@@ -10800,6 +12354,43 @@
     "coordinate": {
       "lat": 24.080963208755435,
       "lng": 120.48145674847301,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "今日施工案件 1151100051",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "今日施工",
+    "workingState": "是",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 1
+      }
+    },
+    "applicationNumber": "1151100051",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.06276326645117,
+      "lng": 120.54292487236872,
       "polygon": null
     }
   }
