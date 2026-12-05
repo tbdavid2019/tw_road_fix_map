@@ -10139,43 +10139,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1151000404",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 5
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 5
-      }
-    },
-    "applicationNumber": "1151000404",
-    "licenseNumber": "N/A",
-    "applicant": "欣林天然氣股份公司",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.967277348081694,
-      "lng": 120.56773930300953,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1151000405",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -11910,6 +11873,43 @@
     "coordinate": {
       "lat": 23.859904514369294,
       "lng": 120.58773183252777,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "今日施工案件 1151000404",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "今日施工",
+    "workingState": "是",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 5
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 5
+      }
+    },
+    "applicationNumber": "1151000404",
+    "licenseNumber": "N/A",
+    "applicant": "欣林天然氣股份公司",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.967277348081694,
+      "lng": 120.56773930300953,
       "polygon": null
     }
   },
