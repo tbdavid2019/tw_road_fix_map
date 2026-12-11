@@ -4525,55 +4525,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          305611.066,
-          2771901.741
-        ]
-      },
-      "properties": {
-        "Ac_no": "GT1150307",
-        "sno": "2",
-        "AppMode": "4",
-        "X": "305611.066",
-        "Y": "2771901.741",
-        "AppTime": "115/12/11 11:06:04",
-        "App_Name": "大台北瓦斯",
-        "C_Name": "松山",
-        "Addr": "敦化北路155巷16號前",
-        "Cb_Da": "115/12/10",
-        "Ce_Da": "115/12/13",
-        "Co_Ti": "依現場搶修狀況而定",
-        "Tc_Na": "茂德工程有限公司",
-        "Tc_Ma": "陳ＯＯ",
-        "Tc_Tl": "0961098110",
-        "Tc_Ma3": "鐘ＯＯ",
-        "Tc_Tl3": "0982634220",
-        "NPurp": "搶修",
-        "DType": "其他",
-        "DLen": "2",
-        "IsStay": "否",
-        "IsBlock": "否",
-        "PlanB": "",
-        "WItem": "",
-        "Positions_type": "MultiLineString",
-        "Positions": [
-          [
-            [
-              305611.056,
-              2771904.231
-            ],
-            [
-              305611.066,
-              2771901.741
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           305867.707,
           2771646.256
         ]
