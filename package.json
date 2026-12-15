@@ -5,12 +5,13 @@
   "private": true,
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.3.1",
-    "@react-google-maps/api": "^2.2.0",
+    "@react-google-maps/api": "^2.20.8",
+    "date-fns": "^4.1.0",
     "eslint-plugin-react-perf": "^3.3.3",
     "proj4": "^2.19.10",
-    "react": "^17.0.2",
-    "react-datepicker": "^4.1.1",
-    "react-dom": "^17.0.2",
+    "react": "^19.3.1",
+    "react-datepicker": "^9.1.0",
+    "react-dom": "^19.3.1",
     "react-spring-bottom-sheet": "^3.4.1",
     "sass": "^1.107.0",
     "web-vitals": "^6.2.3"
@@ -30,6 +31,17 @@
     "vite": "^8.3.5"
   },
   "overrides": {
-    "glob": "14.0.6"
+    "glob": "14.0.6",
+    "react-spring-bottom-sheet": {
+      "react": "^19.3.1",
+      "react-dom": "^19.3.1"
+    },
+    "@reach/portal": {
+      "react": "^19.3.1",
+      "react-dom": "^19.3.1"
+    },
+    "@xstate/react": {
+      "react": "^19.3.1"
+    }
   }
 }
