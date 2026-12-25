@@ -13691,43 +13691,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1151100183",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 25
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 25
-      }
-    },
-    "applicationNumber": "1151100183",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處員林營運所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.94827692352736,
-      "lng": 120.57459443553893,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1151100186",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -14352,43 +14315,6 @@
     "coordinate": {
       "lat": 24.11847276484277,
       "lng": 120.47741067454972,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "預定施工案件 1151100249",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 25
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 25
-      }
-    },
-    "applicationNumber": "1151100249",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處員林營運所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.961955390247603,
-      "lng": 120.56566661412604,
       "polygon": null
     }
   },
@@ -15684,43 +15610,6 @@
     "coordinate": {
       "lat": 24.1591790875307,
       "lng": 120.47952881692694,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "預定施工案件 1151100456",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 25
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 25
-      }
-    },
-    "applicationNumber": "1151100456",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處員林營運所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.948726247862677,
-      "lng": 120.5754114671681,
       "polygon": null
     }
   },
@@ -17095,6 +16984,117 @@
   },
   {
     "city": "彰化縣",
+    "title": "今日施工案件 1151100183",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "今日施工",
+    "workingState": "是",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 25
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 25
+      }
+    },
+    "applicationNumber": "1151100183",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處員林營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.94827692352736,
+      "lng": 120.57459443553893,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "今日施工案件 1151100249",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "今日施工",
+    "workingState": "是",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 25
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 25
+      }
+    },
+    "applicationNumber": "1151100249",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處員林營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.961955390247603,
+      "lng": 120.56566661412604,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "今日施工案件 1151100249",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "今日施工",
+    "workingState": "是",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 25
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 25
+      }
+    },
+    "applicationNumber": "1151100249",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處員林營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.961955390247603,
+      "lng": 120.56566661412604,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "今日施工案件 1151100255",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -17164,6 +17164,43 @@
     "coordinate": {
       "lat": 24.051941726795423,
       "lng": 120.46917877086638,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "今日施工案件 1151100456",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "今日施工",
+    "workingState": "是",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 25
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 25
+      }
+    },
+    "applicationNumber": "1151100456",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處員林營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.948726247862677,
+      "lng": 120.5754114671681,
       "polygon": null
     }
   }
