@@ -1,43 +1,6 @@
 [
   {
     "city": "彰化縣",
-    "title": "申請中案件 1130900400",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1130900400",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處彰化服務所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.149019707731362,
-      "lng": 120.46277727674294,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "申請中案件 1150100356",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -48,12 +11,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150100356",
@@ -75,6 +38,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1150400080",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      }
+    },
+    "applicationNumber": "1150400080",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.114433961192933,
+      "lng": 120.49656096626406,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1150400084",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -85,12 +85,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150400084",
@@ -122,12 +122,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150400098",
@@ -159,12 +159,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150700311",
@@ -196,12 +196,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150700315",
@@ -233,12 +233,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150700420",
@@ -270,12 +270,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800154",
@@ -307,12 +307,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800412",
@@ -344,12 +344,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000047",
@@ -381,12 +381,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000424",
@@ -408,7 +408,7 @@
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1151100007",
+    "title": "申請中案件 1151100055",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -418,17 +418,17 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
-    "applicationNumber": "1151100007",
+    "applicationNumber": "1151100055",
     "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處彰化服務所",
+    "applicant": "台灣電力股份有限公司彰化區營業處",
     "contractor": {
       "name": "N/A",
       "phone": "N/A"
@@ -438,45 +438,8 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 24.084414949215734,
-      "lng": 120.55552613377716,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "申請中案件 1151100092",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151100092",
-    "licenseNumber": "N/A",
-    "applicant": "台灣電力股份有限公司南投區營業處",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.019799897510616,
-      "lng": 120.62755799475538,
+      "lat": 23.94877477571286,
+      "lng": 120.57520056873237,
       "polygon": null
     }
   },
@@ -492,12 +455,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100100",
@@ -529,12 +492,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100104",
@@ -566,12 +529,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100141",
@@ -603,12 +566,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100190",
@@ -640,12 +603,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100222",
@@ -677,12 +640,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100223",
@@ -714,12 +677,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100236",
@@ -751,12 +714,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100237",
@@ -788,12 +751,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100240",
@@ -825,12 +788,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100261",
@@ -862,12 +825,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100274",
@@ -899,12 +862,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100278",
@@ -936,12 +899,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100279",
@@ -973,12 +936,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100280",
@@ -1010,12 +973,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100286",
@@ -1047,12 +1010,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100288",
@@ -1084,12 +1047,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100294",
@@ -1121,12 +1084,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100295",
@@ -1158,12 +1121,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100299",
@@ -1185,43 +1148,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1151100323",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151100323",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處彰化服務所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.101914647136105,
-      "lng": 120.49605401460857,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "申請中案件 1151100326",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -1232,12 +1158,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100326",
@@ -1259,43 +1185,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1151100327",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151100327",
-    "licenseNumber": "N/A",
-    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.959590027375125,
-      "lng": 120.48157959057689,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "申請中案件 1151100328",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -1306,12 +1195,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100328",
@@ -1333,43 +1222,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1151100329",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151100329",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處彰化服務所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.108902762048373,
-      "lng": 120.53434428767729,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "申請中案件 1151100332",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -1380,12 +1232,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100332",
@@ -1417,12 +1269,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100338",
@@ -1444,6 +1296,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1151100344",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      }
+    },
+    "applicationNumber": "1151100344",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.0749883165894,
+      "lng": 120.54521687395808,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1151100349",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -1454,12 +1343,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100349",
@@ -1481,43 +1370,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1151100353",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151100353",
-    "licenseNumber": "N/A",
-    "applicant": "台灣電力股份有限公司彰化區營業處",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.87720334450407,
-      "lng": 120.52486201313381,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "申請中案件 1151100355",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -1528,12 +1380,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100355",
@@ -1565,12 +1417,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100366",
@@ -1602,12 +1454,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100368",
@@ -1639,12 +1491,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100369",
@@ -1676,12 +1528,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100374",
@@ -1713,12 +1565,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100375",
@@ -1750,12 +1602,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100380",
@@ -1787,12 +1639,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100382",
@@ -1824,12 +1676,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100383",
@@ -1861,12 +1713,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100385",
@@ -1898,12 +1750,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100386",
@@ -1935,12 +1787,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100387",
@@ -1972,12 +1824,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100391",
@@ -2009,12 +1861,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100405",
@@ -2046,12 +1898,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100408",
@@ -2083,12 +1935,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100414",
@@ -2120,12 +1972,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100420",
@@ -2147,43 +1999,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1151100430",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151100430",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處彰化服務所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.09128529106435,
-      "lng": 120.4964202550065,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "申請中案件 1151100435",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -2194,12 +2009,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100435",
@@ -2231,12 +2046,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100436",
@@ -2268,12 +2083,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100437",
@@ -2305,12 +2120,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100438",
@@ -2332,154 +2147,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1151100443",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151100443",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處彰化服務所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.07358311918785,
-      "lng": 120.54479574603684,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "申請中案件 1151100444",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151100444",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處彰化服務所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.1404195022057,
-      "lng": 120.4540781199685,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "申請中案件 1151100445",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151100445",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處彰化服務所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.120271813617666,
-      "lng": 120.51769369298138,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "申請中案件 1151100446",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151100446",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處彰化服務所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.080338448365808,
-      "lng": 120.4984477063669,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "申請中案件 1151100458",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -2490,12 +2157,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100458",
@@ -2527,12 +2194,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100462",
@@ -2564,12 +2231,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100471",
@@ -2601,12 +2268,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100472",
@@ -2638,12 +2305,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100473",
@@ -2675,12 +2342,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100476",
@@ -2712,12 +2379,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100477",
@@ -2749,12 +2416,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100482",
@@ -2786,12 +2453,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100483",
@@ -2823,12 +2490,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100484",
@@ -2860,12 +2527,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100485",
@@ -2887,43 +2554,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1151100486",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151100486",
-    "licenseNumber": "N/A",
-    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.066041001440244,
-      "lng": 120.52672092895995,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "申請中案件 1151100487",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -2934,12 +2564,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100487",
@@ -2971,12 +2601,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100494",
@@ -3008,12 +2638,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100505",
@@ -3045,12 +2675,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100512",
@@ -3082,12 +2712,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100513",
@@ -3119,12 +2749,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100514",
@@ -3156,12 +2786,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100519",
@@ -3193,12 +2823,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100523",
@@ -3230,12 +2860,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200003",
@@ -3267,12 +2897,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200009",
@@ -3304,12 +2934,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200010",
@@ -3341,12 +2971,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200011",
@@ -3378,12 +3008,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200013",
@@ -3415,12 +3045,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200020",
@@ -3452,12 +3082,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200022",
@@ -3489,12 +3119,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200027",
@@ -3526,12 +3156,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200028",
@@ -3563,12 +3193,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200029",
@@ -3600,12 +3230,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200032",
@@ -3637,12 +3267,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200038",
@@ -3674,12 +3304,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200039",
@@ -3711,12 +3341,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200042",
@@ -3748,12 +3378,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200048",
@@ -3785,12 +3415,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200051",
@@ -3822,12 +3452,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200052",
@@ -3859,12 +3489,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200077",
@@ -3896,12 +3526,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200078",
@@ -3933,12 +3563,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200080",
@@ -3970,12 +3600,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200081",
@@ -4007,12 +3637,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200083",
@@ -4044,12 +3674,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200088",
@@ -4081,12 +3711,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200089",
@@ -4118,12 +3748,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200090",
@@ -4145,43 +3775,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1151200100",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151200100",
-    "licenseNumber": "N/A",
-    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.946886364640513,
-      "lng": 120.57936908424502,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "申請中案件 1151200101",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -4192,12 +3785,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200101",
@@ -4229,12 +3822,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200102",
@@ -4256,6 +3849,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1151200103",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      }
+    },
+    "applicationNumber": "1151200103",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.04046704124848,
+      "lng": 120.50281483673938,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1151200105",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -4266,12 +3896,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200105",
@@ -4303,12 +3933,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200108",
@@ -4340,12 +3970,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200111",
@@ -4377,12 +4007,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200118",
@@ -4414,12 +4044,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200120",
@@ -4451,12 +4081,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200124",
@@ -4488,12 +4118,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200125",
@@ -4525,12 +4155,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200129",
@@ -4562,12 +4192,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200130",
@@ -4599,12 +4229,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200132",
@@ -4636,12 +4266,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200136",
@@ -4673,12 +4303,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200137",
@@ -4710,12 +4340,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200140",
@@ -4747,12 +4377,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200141",
@@ -4784,12 +4414,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200142",
@@ -4821,12 +4451,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200154",
@@ -4858,12 +4488,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200156",
@@ -4895,12 +4525,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200159",
@@ -4932,12 +4562,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200161",
@@ -4969,12 +4599,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200164",
@@ -5006,12 +4636,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200171",
@@ -5043,12 +4673,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200172",
@@ -5080,12 +4710,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200175",
@@ -5117,12 +4747,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200176",
@@ -5154,12 +4784,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200178",
@@ -5191,12 +4821,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200179",
@@ -5228,12 +4858,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200180",
@@ -5265,12 +4895,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200183",
@@ -5302,12 +4932,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200184",
@@ -5339,12 +4969,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200187",
@@ -5366,6 +4996,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1151200188",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      }
+    },
+    "applicationNumber": "1151200188",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處北斗營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.893483272703584,
+      "lng": 120.45787040403674,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1151200192",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -5376,12 +5043,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200192",
@@ -5413,12 +5080,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200193",
@@ -5450,12 +5117,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200200",
@@ -5487,12 +5154,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200202",
@@ -5524,12 +5191,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200207",
@@ -5561,12 +5228,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200208",
@@ -5598,12 +5265,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200212",
@@ -5635,12 +5302,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200222",
@@ -5672,12 +5339,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200225",
@@ -5709,12 +5376,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200226",
@@ -5746,12 +5413,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200227",
@@ -5783,12 +5450,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200237",
@@ -5820,12 +5487,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200239",
@@ -5857,12 +5524,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200241",
@@ -5894,12 +5561,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200247",
@@ -5931,12 +5598,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200249",
@@ -5968,12 +5635,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200253",
@@ -6005,12 +5672,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200256",
@@ -6042,12 +5709,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200259",
@@ -6079,12 +5746,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200267",
@@ -6106,43 +5773,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1151200272",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151200272",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處二林營運所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.897087253380743,
-      "lng": 120.36659650928856,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "申請中案件 1151200275",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -6153,12 +5783,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200275",
@@ -6180,43 +5810,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "申請中案件 1151200276",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "申請中",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151200276",
-    "licenseNumber": "N/A",
-    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.067857918870402,
-      "lng": 120.52669126202102,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "申請中案件 1151200293",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -6227,12 +5820,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200293",
@@ -6264,12 +5857,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200295",
@@ -6301,12 +5894,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200304",
@@ -6338,12 +5931,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200305",
@@ -6375,12 +5968,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200315",
@@ -6412,12 +6005,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200317",
@@ -6449,12 +6042,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200326",
@@ -6486,12 +6079,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200328",
@@ -6513,6 +6106,80 @@
   },
   {
     "city": "彰化縣",
+    "title": "申請中案件 1151200344",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      }
+    },
+    "applicationNumber": "1151200344",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.892766818126454,
+      "lng": 120.33321515513228,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
+    "title": "申請中案件 1151200349",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "申請中",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      }
+    },
+    "applicationNumber": "1151200349",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.898027228344333,
+      "lng": 120.40050490406844,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "申請中案件 1151200351",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -6523,12 +6190,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200351",
@@ -6560,12 +6227,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200356",
@@ -6597,12 +6264,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1140300422",
@@ -6634,12 +6301,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1140400056",
@@ -6671,12 +6338,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1140500222",
@@ -6708,12 +6375,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1140800012",
@@ -6745,12 +6412,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1140800291",
@@ -6782,12 +6449,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1141100463",
@@ -6809,6 +6476,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1150100064",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      }
+    },
+    "applicationNumber": "1150100064",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.04562292330351,
+      "lng": 120.54951409635821,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1150100341",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -6819,12 +6523,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150100341",
@@ -6856,12 +6560,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150100345",
@@ -6893,12 +6597,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150100483",
@@ -6930,12 +6634,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150200049",
@@ -6957,6 +6661,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1150200211",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      }
+    },
+    "applicationNumber": "1150200211",
+    "licenseNumber": "N/A",
+    "applicant": "台灣電力股份有限公司中區施工處",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.986935372871958,
+      "lng": 120.54051519453482,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1150200239",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -6967,12 +6708,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150200239",
@@ -7004,12 +6745,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150200275",
@@ -7041,12 +6782,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150200286",
@@ -7078,12 +6819,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150300060",
@@ -7115,12 +6856,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150300274",
@@ -7152,12 +6893,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150300307",
@@ -7189,12 +6930,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150300359",
@@ -7226,12 +6967,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150400326",
@@ -7263,12 +7004,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150400481",
@@ -7290,43 +7031,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1150500068",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1150500068",
-    "licenseNumber": "N/A",
-    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.966205901932828,
-      "lng": 120.56405585950901,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1150500079",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -7337,12 +7041,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150500079",
@@ -7374,12 +7078,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150500117",
@@ -7411,12 +7115,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150500199",
@@ -7448,12 +7152,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150500202",
@@ -7475,6 +7179,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1150500389",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      }
+    },
+    "applicationNumber": "1150500389",
+    "licenseNumber": "N/A",
+    "applicant": "台灣電力股份有限公司彰化區營業處",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.982895291122027,
+      "lng": 120.4345551057638,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1150500455",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -7485,12 +7226,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150500455",
@@ -7522,12 +7263,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150500467",
@@ -7559,12 +7300,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150600030",
@@ -7586,7 +7327,7 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1150600045",
+    "title": "預定施工案件 1150600105",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -7596,17 +7337,17 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
-    "applicationNumber": "1150600045",
+    "applicationNumber": "1150600105",
     "licenseNumber": "N/A",
-    "applicant": "台灣電力股份有限公司彰化區營業處",
+    "applicant": "台灣自來水股份有限公司第十一區管理處花壇營運所",
     "contractor": {
       "name": "N/A",
       "phone": "N/A"
@@ -7616,8 +7357,8 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 24.06076086721184,
-      "lng": 120.43867621053555,
+      "lat": 23.97704305397202,
+      "lng": 120.5278023760842,
       "polygon": null
     }
   },
@@ -7633,12 +7374,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150600400",
@@ -7670,12 +7411,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150600413",
@@ -7707,12 +7448,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150600446",
@@ -7744,12 +7485,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150700006",
@@ -7781,12 +7522,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150700030",
@@ -7818,12 +7559,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150700034",
@@ -7855,12 +7596,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150700042",
@@ -7892,12 +7633,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150700092",
@@ -7919,6 +7660,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1150700095",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      }
+    },
+    "applicationNumber": "1150700095",
+    "licenseNumber": "N/A",
+    "applicant": "台灣電力股份有限公司彰化區營業處",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.150200207833155,
+      "lng": 120.48663644661104,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1150700206",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -7929,12 +7707,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150700206",
@@ -7966,12 +7744,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150700260",
@@ -8003,12 +7781,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150700276",
@@ -8040,12 +7818,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150700277",
@@ -8077,12 +7855,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150700289",
@@ -8114,12 +7892,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150700345",
@@ -8151,12 +7929,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150700434",
@@ -8188,12 +7966,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150700508",
@@ -8215,43 +7993,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1150800034",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1150800034",
-    "licenseNumber": "N/A",
-    "applicant": "台灣電力股份有限公司彰化區營業處",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.95544777767293,
-      "lng": 120.51064451858976,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1150800042",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -8262,12 +8003,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800042",
@@ -8299,12 +8040,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800044",
@@ -8336,12 +8077,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800093",
@@ -8373,12 +8114,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800112",
@@ -8410,12 +8151,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800123",
@@ -8447,12 +8188,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800130",
@@ -8484,12 +8225,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800146",
@@ -8521,12 +8262,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800153",
@@ -8558,12 +8299,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800155",
@@ -8585,80 +8326,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1150800182",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1150800182",
-    "licenseNumber": "N/A",
-    "applicant": "台灣電力股份有限公司彰化區營業處",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.057201094626347,
-      "lng": 120.43849427327991,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "預定施工案件 1150800183",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1150800183",
-    "licenseNumber": "N/A",
-    "applicant": "台灣電力股份有限公司彰化區營業處",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.05716489017818,
-      "lng": 120.43850125063857,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1150800212",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -8669,12 +8336,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800212",
@@ -8706,12 +8373,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800248",
@@ -8743,12 +8410,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800259",
@@ -8780,12 +8447,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800299",
@@ -8817,12 +8484,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800337",
@@ -8854,12 +8521,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800369",
@@ -8891,12 +8558,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800379",
@@ -8928,12 +8595,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800392",
@@ -8965,12 +8632,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800441",
@@ -9002,12 +8669,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800445",
@@ -9039,12 +8706,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800446",
@@ -9076,12 +8743,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800462",
@@ -9113,12 +8780,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800482",
@@ -9150,12 +8817,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800483",
@@ -9187,12 +8854,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800484",
@@ -9224,12 +8891,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150800516",
@@ -9261,12 +8928,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150900024",
@@ -9298,12 +8965,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150900030",
@@ -9335,12 +9002,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150900047",
@@ -9372,12 +9039,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150900061",
@@ -9409,12 +9076,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150900126",
@@ -9446,12 +9113,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150900139",
@@ -9483,12 +9150,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150900142",
@@ -9520,12 +9187,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150900169",
@@ -9547,80 +9214,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1150900196",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1150900196",
-    "licenseNumber": "N/A",
-    "applicant": "台灣電力股份有限公司彰化區營業處",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.903834189655125,
-      "lng": 120.53521425791577,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "預定施工案件 1150900201",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1150900201",
-    "licenseNumber": "N/A",
-    "applicant": "台灣電力股份有限公司彰化區營業處",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.95032394993151,
-      "lng": 120.56391988137412,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1150900229",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -9631,12 +9224,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150900229",
@@ -9668,12 +9261,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150900251",
@@ -9695,6 +9288,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1150900258",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      }
+    },
+    "applicationNumber": "1150900258",
+    "licenseNumber": "N/A",
+    "applicant": "台灣電力股份有限公司彰化區營業處",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.105900365570164,
+      "lng": 120.49243173970365,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1150900267",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -9705,12 +9335,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150900267",
@@ -9742,12 +9372,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150900268",
@@ -9769,43 +9399,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1150900325",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1150900325",
-    "licenseNumber": "N/A",
-    "applicant": "台灣電力股份有限公司彰化區營業處",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.159583856279998,
-      "lng": 120.48368607016533,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1150900344",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -9816,12 +9409,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150900344",
@@ -9853,12 +9446,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150900369",
@@ -9890,12 +9483,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150900370",
@@ -9917,43 +9510,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1150900387",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1150900387",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處彰化服務所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.155411278955466,
-      "lng": 120.51316775106326,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1150900395",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -9964,12 +9520,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150900395",
@@ -10001,12 +9557,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150900397",
@@ -10038,12 +9594,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150900422",
@@ -10075,12 +9631,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150900433",
@@ -10112,12 +9668,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150900434",
@@ -10149,12 +9705,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150900438",
@@ -10186,12 +9742,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1150900454",
@@ -10223,12 +9779,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000024",
@@ -10260,12 +9816,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000031",
@@ -10297,12 +9853,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000032",
@@ -10334,12 +9890,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000036",
@@ -10371,12 +9927,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000037",
@@ -10408,12 +9964,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000040",
@@ -10445,12 +10001,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000041",
@@ -10472,43 +10028,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1151000043",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151000043",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理彰化給水廠",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.094394736755333,
-      "lng": 120.53553042128846,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1151000050",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -10519,12 +10038,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000050",
@@ -10556,12 +10075,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000060",
@@ -10593,12 +10112,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000098",
@@ -10630,12 +10149,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000099",
@@ -10667,12 +10186,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000100",
@@ -10704,12 +10223,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000104",
@@ -10741,12 +10260,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000108",
@@ -10778,12 +10297,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000115",
@@ -10815,12 +10334,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000122",
@@ -10852,12 +10371,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000125",
@@ -10889,12 +10408,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000127",
@@ -10926,12 +10445,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000136",
@@ -10963,12 +10482,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000143",
@@ -11000,12 +10519,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000147",
@@ -11037,12 +10556,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000154",
@@ -11064,80 +10583,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1151000170",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151000170",
-    "licenseNumber": "N/A",
-    "applicant": "台灣電力股份有限公司彰化區營業處",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.876276914009445,
-      "lng": 120.35952661953587,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "預定施工案件 1151000171",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151000171",
-    "licenseNumber": "N/A",
-    "applicant": "台灣電力股份有限公司彰化區營業處",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.083886714444436,
-      "lng": 120.48487010439793,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1151000172",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -11148,12 +10593,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000172",
@@ -11185,12 +10630,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000186",
@@ -11222,12 +10667,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000191",
@@ -11259,12 +10704,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000193",
@@ -11296,12 +10741,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000195",
@@ -11323,43 +10768,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1151000200",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151000200",
-    "licenseNumber": "N/A",
-    "applicant": "台灣電力股份有限公司彰化區營業處",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.0639634398105,
-      "lng": 120.50997528807497,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1151000206",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -11370,12 +10778,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000206",
@@ -11407,12 +10815,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000214",
@@ -11444,12 +10852,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000217",
@@ -11481,12 +10889,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000228",
@@ -11518,12 +10926,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000231",
@@ -11555,12 +10963,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000232",
@@ -11592,12 +11000,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000241",
@@ -11629,12 +11037,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000242",
@@ -11666,12 +11074,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000245",
@@ -11703,12 +11111,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000252",
@@ -11740,12 +11148,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000255",
@@ -11777,12 +11185,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000259",
@@ -11814,12 +11222,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000262",
@@ -11851,12 +11259,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000273",
@@ -11888,12 +11296,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000288",
@@ -11925,12 +11333,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000296",
@@ -11962,12 +11370,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000303",
@@ -11999,12 +11407,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000307",
@@ -12036,12 +11444,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000320",
@@ -12073,12 +11481,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000321",
@@ -12110,12 +11518,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000324",
@@ -12147,12 +11555,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000325",
@@ -12184,12 +11592,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000326",
@@ -12221,12 +11629,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000331",
@@ -12258,12 +11666,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000339",
@@ -12285,43 +11693,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1151000345",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151000345",
-    "licenseNumber": "N/A",
-    "applicant": "台灣電力股份有限公司彰化區營業處",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.161551100741775,
-      "lng": 120.47711687298548,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1151000347",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -12332,12 +11703,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000347",
@@ -12369,12 +11740,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000354",
@@ -12406,12 +11777,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000356",
@@ -12443,12 +11814,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000367",
@@ -12480,12 +11851,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000368",
@@ -12517,12 +11888,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000379",
@@ -12554,12 +11925,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000395",
@@ -12591,12 +11962,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000397",
@@ -12628,12 +11999,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000403",
@@ -12665,12 +12036,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000404",
@@ -12702,12 +12073,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000420",
@@ -12739,12 +12110,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000421",
@@ -12766,6 +12137,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1151000423",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      }
+    },
+    "applicationNumber": "1151000423",
+    "licenseNumber": "N/A",
+    "applicant": "台灣電力股份有限公司彰化區營業處",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.094522232351054,
+      "lng": 120.46262196590565,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1151000437",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -12776,12 +12184,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000437",
@@ -12813,12 +12221,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151000446",
@@ -12850,12 +12258,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100010",
@@ -12887,12 +12295,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100011",
@@ -12914,43 +12322,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1151100014",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151100014",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處彰化服務所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.145214777901113,
-      "lng": 120.47569711675847,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1151100029",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -12961,12 +12332,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100029",
@@ -12998,12 +12369,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100037",
@@ -13035,12 +12406,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100043",
@@ -13072,12 +12443,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100057",
@@ -13109,12 +12480,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100059",
@@ -13136,43 +12507,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1151100063",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151100063",
-    "licenseNumber": "N/A",
-    "applicant": "台灣電力股份有限公司彰化區營業處",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.16146316724711,
-      "lng": 120.48304857385642,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1151100064",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -13183,12 +12517,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100064",
@@ -13220,12 +12554,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100065",
@@ -13257,12 +12591,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100071",
@@ -13294,12 +12628,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100079",
@@ -13331,12 +12665,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100080",
@@ -13368,12 +12702,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100083",
@@ -13405,12 +12739,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100084",
@@ -13442,12 +12776,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100085",
@@ -13479,12 +12813,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100102",
@@ -13516,12 +12850,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100105",
@@ -13553,12 +12887,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100109",
@@ -13590,12 +12924,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100110",
@@ -13627,12 +12961,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100111",
@@ -13664,12 +12998,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100112",
@@ -13701,12 +13035,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100123",
@@ -13738,12 +13072,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100126",
@@ -13775,12 +13109,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100127",
@@ -13812,12 +13146,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100139",
@@ -13849,12 +13183,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100140",
@@ -13886,12 +13220,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100143",
@@ -13923,12 +13257,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100145",
@@ -13960,12 +13294,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100146",
@@ -13997,12 +13331,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100149",
@@ -14034,12 +13368,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100152",
@@ -14071,12 +13405,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100153",
@@ -14108,12 +13442,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100154",
@@ -14145,12 +13479,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100155",
@@ -14182,12 +13516,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100157",
@@ -14219,12 +13553,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100164",
@@ -14256,12 +13590,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100165",
@@ -14293,12 +13627,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100167",
@@ -14330,12 +13664,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100168",
@@ -14367,12 +13701,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100170",
@@ -14404,12 +13738,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100176",
@@ -14441,12 +13775,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100183",
@@ -14468,43 +13802,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1151100186",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151100186",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處北斗營運所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.880577148484193,
-      "lng": 120.5472441999818,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1151100191",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -14515,12 +13812,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100191",
@@ -14552,12 +13849,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100192",
@@ -14589,12 +13886,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100195",
@@ -14626,12 +13923,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100196",
@@ -14663,12 +13960,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100198",
@@ -14700,12 +13997,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100199",
@@ -14737,12 +14034,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100205",
@@ -14774,12 +14071,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100209",
@@ -14811,12 +14108,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100213",
@@ -14848,12 +14145,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100214",
@@ -14885,12 +14182,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100215",
@@ -14922,12 +14219,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100229",
@@ -14949,6 +14246,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1151100230",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      }
+    },
+    "applicationNumber": "1151100230",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處彰化服務所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.164971390610063,
+      "lng": 120.48720513531558,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1151100231",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -14959,12 +14293,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100231",
@@ -14996,12 +14330,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100235",
@@ -15023,80 +14357,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1151100238",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151100238",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處北斗營運所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.924948230129985,
-      "lng": 120.5229826360074,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "預定施工案件 1151100241",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151100241",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處北斗營運所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.89944826957682,
-      "lng": 120.54967517630249,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1151100249",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -15107,12 +14367,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100249",
@@ -15144,12 +14404,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100250",
@@ -15171,6 +14431,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1151100255",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      }
+    },
+    "applicationNumber": "1151100255",
+    "licenseNumber": "N/A",
+    "applicant": "台灣電力股份有限公司中區施工處",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.990483279305113,
+      "lng": 120.55259096776464,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1151100260",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -15181,12 +14478,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100260",
@@ -15218,12 +14515,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100264",
@@ -15255,12 +14552,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100271",
@@ -15292,12 +14589,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100272",
@@ -15329,12 +14626,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100275",
@@ -15366,12 +14663,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100282",
@@ -15403,12 +14700,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100283",
@@ -15440,12 +14737,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100285",
@@ -15477,12 +14774,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100292",
@@ -15504,43 +14801,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1151100296",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151100296",
-    "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處北斗營運所",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.88635664553897,
-      "lng": 120.49169808246553,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1151100300",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -15551,12 +14811,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100300",
@@ -15588,12 +14848,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100302",
@@ -15625,12 +14885,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100304",
@@ -15662,12 +14922,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100305",
@@ -15699,12 +14959,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100309",
@@ -15736,12 +14996,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100310",
@@ -15773,12 +15033,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100314",
@@ -15810,12 +15070,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100315",
@@ -15847,12 +15107,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100316",
@@ -15884,12 +15144,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100318",
@@ -15911,6 +15171,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1151100320",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      }
+    },
+    "applicationNumber": "1151100320",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處彰化服務所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.14193206320971,
+      "lng": 120.46631281118938,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1151100322",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -15921,12 +15218,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100322",
@@ -15958,12 +15255,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100325",
@@ -15995,12 +15292,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100341",
@@ -16032,12 +15329,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100348",
@@ -16069,12 +15366,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100365",
@@ -16106,12 +15403,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100373",
@@ -16143,12 +15440,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100381",
@@ -16170,7 +15467,7 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1151100384",
+    "title": "預定施工案件 1151100389",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -16180,17 +15477,17 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
-    "applicationNumber": "1151100384",
+    "applicationNumber": "1151100389",
     "licenseNumber": "N/A",
-    "applicant": "台灣自來水股份有限公司第十一區管理處彰化服務所",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
     "contractor": {
       "name": "N/A",
       "phone": "N/A"
@@ -16200,8 +15497,8 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 24.14654736698274,
-      "lng": 120.48695195454384,
+      "lat": 24.07161524337038,
+      "lng": 120.52819141603561,
       "polygon": null
     }
   },
@@ -16217,12 +15514,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100399",
@@ -16254,12 +15551,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100402",
@@ -16291,12 +15588,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100403",
@@ -16328,12 +15625,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100431",
@@ -16365,12 +15662,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100432",
@@ -16402,12 +15699,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100442",
@@ -16439,12 +15736,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100447",
@@ -16476,12 +15773,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100449",
@@ -16513,12 +15810,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100452",
@@ -16550,12 +15847,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100456",
@@ -16587,12 +15884,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100457",
@@ -16624,12 +15921,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100466",
@@ -16661,12 +15958,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100468",
@@ -16698,12 +15995,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100499",
@@ -16735,12 +16032,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100503",
@@ -16772,12 +16069,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100507",
@@ -16799,6 +16096,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1151100510",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      }
+    },
+    "applicationNumber": "1151100510",
+    "licenseNumber": "N/A",
+    "applicant": "台灣電力股份有限公司彰化區營業處",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.896154020284364,
+      "lng": 120.5661080802637,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1151100515",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -16809,12 +16143,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100515",
@@ -16846,12 +16180,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100522",
@@ -16883,12 +16217,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100526",
@@ -16920,12 +16254,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200001",
@@ -16957,12 +16291,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200004",
@@ -16994,12 +16328,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200006",
@@ -17031,12 +16365,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200008",
@@ -17068,12 +16402,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200021",
@@ -17095,43 +16429,6 @@
   },
   {
     "city": "彰化縣",
-    "title": "預定施工案件 1151200025",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "預定施工",
-    "workingState": "否",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151200025",
-    "licenseNumber": "N/A",
-    "applicant": "欣彰天然氣股份公司",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.074370461524214,
-      "lng": 120.54319727924039,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
     "title": "預定施工案件 1151200026",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -17142,12 +16439,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200026",
@@ -17179,12 +16476,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200030",
@@ -17216,12 +16513,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200031",
@@ -17253,12 +16550,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200034",
@@ -17290,12 +16587,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200040",
@@ -17317,6 +16614,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1151200041",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      }
+    },
+    "applicationNumber": "1151200041",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.80771539811384,
+      "lng": 120.61534309924713,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1151200043",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -17327,12 +16661,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200043",
@@ -17364,12 +16698,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200053",
@@ -17401,12 +16735,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200058",
@@ -17438,12 +16772,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200059",
@@ -17475,12 +16809,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200060",
@@ -17512,12 +16846,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200064",
@@ -17549,12 +16883,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200082",
@@ -17586,12 +16920,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200085",
@@ -17623,12 +16957,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200092",
@@ -17660,12 +16994,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200093",
@@ -17697,12 +17031,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200094",
@@ -17724,6 +17058,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1151200096",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      }
+    },
+    "applicationNumber": "1151200096",
+    "licenseNumber": "N/A",
+    "applicant": "台灣自來水股份有限公司第十一區管理處二林營運所",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 23.927420175797057,
+      "lng": 120.31669415183411,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1151200098",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -17734,12 +17105,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200098",
@@ -17771,12 +17142,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200107",
@@ -17808,12 +17179,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200109",
@@ -17845,12 +17216,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200114",
@@ -17882,12 +17253,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200122",
@@ -17909,6 +17280,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1151200139",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      }
+    },
+    "applicationNumber": "1151200139",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.084281704173584,
+      "lng": 120.55361235613448,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1151200163",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -17919,12 +17327,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200163",
@@ -17956,12 +17364,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200173",
@@ -17993,12 +17401,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200190",
@@ -18020,6 +17428,43 @@
   },
   {
     "city": "彰化縣",
+    "title": "預定施工案件 1151200276",
+    "distriction": "全地區",
+    "address": "施工位置未提供",
+    "pipeType": "道路施工",
+    "constructionType": "預定施工",
+    "workingState": "否",
+    "date": {
+      "start": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      },
+      "end": {
+        "year": 2026,
+        "month": 12,
+        "day": 29
+      }
+    },
+    "applicationNumber": "1151200276",
+    "licenseNumber": "N/A",
+    "applicant": "中華電信股份有限公司彰化營運處(北彰化)",
+    "contractor": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "personInCharge": {
+      "name": "N/A",
+      "phone": "N/A"
+    },
+    "coordinate": {
+      "lat": 24.067857918870402,
+      "lng": 120.52669126202102,
+      "polygon": null
+    }
+  },
+  {
+    "city": "彰化縣",
     "title": "預定施工案件 1151200291",
     "distriction": "全地區",
     "address": "施工位置未提供",
@@ -18030,12 +17475,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151200291",
@@ -18057,7 +17502,7 @@
   },
   {
     "city": "彰化縣",
-    "title": "今日施工案件 1150200211",
+    "title": "今日施工案件 1150800182",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -18067,52 +17512,15 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
-    "applicationNumber": "1150200211",
-    "licenseNumber": "N/A",
-    "applicant": "台灣電力股份有限公司中區施工處",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.986935372871958,
-      "lng": 120.54051519453482,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "今日施工案件 1150500389",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "今日施工",
-    "workingState": "是",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1150500389",
+    "applicationNumber": "1150800182",
     "licenseNumber": "N/A",
     "applicant": "台灣電力股份有限公司彰化區營業處",
     "contractor": {
@@ -18124,14 +17532,14 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 23.982895291122027,
-      "lng": 120.4345551057638,
+      "lat": 24.057201094626347,
+      "lng": 120.43849427327991,
       "polygon": null
     }
   },
   {
     "city": "彰化縣",
-    "title": "今日施工案件 1150700095",
+    "title": "今日施工案件 1150800183",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -18141,15 +17549,15 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
-    "applicationNumber": "1150700095",
+    "applicationNumber": "1150800183",
     "licenseNumber": "N/A",
     "applicant": "台灣電力股份有限公司彰化區營業處",
     "contractor": {
@@ -18161,14 +17569,14 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 24.150200207833155,
-      "lng": 120.48663644661104,
+      "lat": 24.05716489017818,
+      "lng": 120.43850125063857,
       "polygon": null
     }
   },
   {
     "city": "彰化縣",
-    "title": "今日施工案件 1150900258",
+    "title": "今日施工案件 1150900387",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -18178,89 +17586,15 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
-    "applicationNumber": "1150900258",
-    "licenseNumber": "N/A",
-    "applicant": "台灣電力股份有限公司彰化區營業處",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.105900365570164,
-      "lng": 120.49243173970365,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "今日施工案件 1151000423",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "今日施工",
-    "workingState": "是",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151000423",
-    "licenseNumber": "N/A",
-    "applicant": "台灣電力股份有限公司彰化區營業處",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 24.094522232351054,
-      "lng": 120.46262196590565,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "今日施工案件 1151100230",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "今日施工",
-    "workingState": "是",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151100230",
+    "applicationNumber": "1150900387",
     "licenseNumber": "N/A",
     "applicant": "台灣自來水股份有限公司第十一區管理處彰化服務所",
     "contractor": {
@@ -18272,14 +17606,14 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 24.164971390610063,
-      "lng": 120.48720513531558,
+      "lat": 24.155411278955466,
+      "lng": 120.51316775106326,
       "polygon": null
     }
   },
   {
     "city": "彰化縣",
-    "title": "今日施工案件 1151100255",
+    "title": "今日施工案件 1151000043",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -18289,17 +17623,17 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
-    "applicationNumber": "1151100255",
+    "applicationNumber": "1151000043",
     "licenseNumber": "N/A",
-    "applicant": "台灣電力股份有限公司中區施工處",
+    "applicant": "台灣自來水股份有限公司第十一區管理彰化給水廠",
     "contractor": {
       "name": "N/A",
       "phone": "N/A"
@@ -18309,14 +17643,14 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 23.990483279305113,
-      "lng": 120.55259096776464,
+      "lat": 24.094394736755333,
+      "lng": 120.53553042128846,
       "polygon": null
     }
   },
   {
     "city": "彰化縣",
-    "title": "今日施工案件 1151100320",
+    "title": "今日施工案件 1151100014",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -18326,15 +17660,15 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
-    "applicationNumber": "1151100320",
+    "applicationNumber": "1151100014",
     "licenseNumber": "N/A",
     "applicant": "台灣自來水股份有限公司第十一區管理處彰化服務所",
     "contractor": {
@@ -18346,8 +17680,8 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 24.14193206320971,
-      "lng": 120.46631281118938,
+      "lat": 24.145214777901113,
+      "lng": 120.47569711675847,
       "polygon": null
     }
   },
@@ -18363,12 +17697,12 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
     "applicationNumber": "1151100340",
@@ -18390,7 +17724,7 @@
   },
   {
     "city": "彰化縣",
-    "title": "今日施工案件 1151100510",
+    "title": "今日施工案件 1151100384",
     "distriction": "全地區",
     "address": "施工位置未提供",
     "pipeType": "道路施工",
@@ -18400,17 +17734,17 @@
       "start": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       },
       "end": {
         "year": 2026,
         "month": 12,
-        "day": 28
+        "day": 29
       }
     },
-    "applicationNumber": "1151100510",
+    "applicationNumber": "1151100384",
     "licenseNumber": "N/A",
-    "applicant": "台灣電力股份有限公司彰化區營業處",
+    "applicant": "台灣自來水股份有限公司第十一區管理處彰化服務所",
     "contractor": {
       "name": "N/A",
       "phone": "N/A"
@@ -18420,45 +17754,8 @@
       "phone": "N/A"
     },
     "coordinate": {
-      "lat": 23.896154020284364,
-      "lng": 120.5661080802637,
-      "polygon": null
-    }
-  },
-  {
-    "city": "彰化縣",
-    "title": "今日施工案件 1151200041",
-    "distriction": "全地區",
-    "address": "施工位置未提供",
-    "pipeType": "道路施工",
-    "constructionType": "今日施工",
-    "workingState": "是",
-    "date": {
-      "start": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "end": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      }
-    },
-    "applicationNumber": "1151200041",
-    "licenseNumber": "N/A",
-    "applicant": "中華電信股份有限公司彰化營運處(南彰化)",
-    "contractor": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "personInCharge": {
-      "name": "N/A",
-      "phone": "N/A"
-    },
-    "coordinate": {
-      "lat": 23.80771539811384,
-      "lng": 120.61534309924713,
+      "lat": 24.14654736698274,
+      "lng": 120.48695195454384,
       "polygon": null
     }
   }
